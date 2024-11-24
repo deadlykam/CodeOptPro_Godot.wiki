@@ -1,1 +1,18 @@
-TODO
+**Inherits:** [normal_bar](https://github.com/deadlykam/CodeOptPro_Godot/wiki/normal_bar)
+
+# Description
+_normal_bar_values_ is similar to [normal_bar](https://github.com/deadlykam/CodeOptPro_Godot/wiki/normal_bar) in functionalities. The only difference is that you must provide the max and current value in the script itself. It will set the max and current values in the _ready() method.
+
+# Properties
+| Type | Name | Default Value |
+|:---|:---|:---|
+| [COP_FixedFloatVar](https://github.com/deadlykam/CodeOptPro_Godot/wiki/COP_FixedFloatVar) | [_max](#cop_fixedfloatvar-_max) |  |
+| [COP_FixedBoolVar](https://github.com/deadlykam/CodeOptPro_Godot/wiki/COP_FixedBoolVar) | [_is_set_cur_value](#cop_fixedboolvar-_is_set_cur_value) |  |
+
+# Property Descriptions
+### [COP_FixedFloatVar](https://github.com/deadlykam/CodeOptPro_Godot/wiki/COP_FixedFloatVar) _max
+The maximum value for the bar. This value will be set in the _ready() method.
+***
+### [COP_FixedBoolVar](https://github.com/deadlykam/CodeOptPro_Godot/wiki/COP_FixedBoolVar) _is_set_cur_value
+Flag to check if to set the current value to max in the _ready() method or NOT. True means to set the current value to max. False means to NOT set the current value to max.
+***
