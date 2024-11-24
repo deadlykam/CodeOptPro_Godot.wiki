@@ -11,16 +11,22 @@ _base_bar_ is the parent/base class for all the bar objects in the tool/plugin [
 # Properties
 | Type | Name | Default Value |
 |:---|:---|:---|
-| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | _value_max | 1 |
-| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | _value_cur | 0 |
-TODO: Link the properties
+| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [_value_max](#int-_value_max--1) | 1 |
+| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [_value_cur](#int-_value_cur--0) | 0 |
 
 # Methods
 | Return Type | Name |
 |:---|:---|
-| void | set_max( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) value ) |
-|  |  |
-TODO
+| void | [set_max](#void-set_max-int-value#void-set_max-int-value)( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) value ) |
+| void | [set_current](#void-set_current-int-value)( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) value ) |
+| [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | [get_normal](#float-get_normal-)() |
+| void | [add](#void-add-int-value)( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) value ) |
+| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [get_value_max](#int-get_value_max-)() |
+| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [get_value_current](#int-get_value_current)() |
+| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [if_full](#bool-is_full-)() |
+| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [is_depleted](#bool-is_depleted-)() |
+| void | [restore](#void-restore-)() |
+| void | [subtract](#void-subtract-int-value)( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) value ) |
 
 # Property Descriptions
 ### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) _value_max = 1
