@@ -58,3 +58,5 @@ TODO: Give link
 ### void add_object ( [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) object)
 This method adds an object to the [_objects](#arraynode-_objects) array to be updated per frame. This method can also be called during run time.
 ***
+
+TODO: Continue adding all the methods. Starting with the public ones first.
