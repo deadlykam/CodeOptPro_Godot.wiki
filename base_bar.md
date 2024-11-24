@@ -53,4 +53,21 @@ This method adds to the [_value_cur](#int-_value_cur--0) or the current value of
 
 **Note:** It is recommended to NOT give negative values as that will potentially make the current value go below 0. This is a bug that will be fixed in future updates and most likely negative values will be ignored by this method. Again it is recommended to NOT use subtraction in this method.
 ***
-**TODO: Continue with the rest of the methods.**
+### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) get_value_max ()
+This method returns the [_value_max](#int-_value_max--1) value which is the maximum value.
+***
+### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) get_value_current()
+This method returns the [_value_cur](#int-_value_cur--0) which is the current value.
+***
+### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) is_full ()
+This method checks if the bar is full which is if [_value_cur](#int-_value_cur--0) equals to [_value_max](#int-_value_max--1).
+***
+### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) is_depleted ()
+This method checks if the bar is empty which is if [_value_cur](#int-_value_cur--0) equals to zero.
+***
+### void restore ()
+This method makes the bar full again by making [_value_cur](#int-_value_cur--0) equal to [_value_max](#int-_value_max--1).
+***
+### void subtract ([int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) value)
+This method subtracts the [_value_cur](#int-_value_cur--0) with the given _value_.
+***
