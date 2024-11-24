@@ -3,6 +3,10 @@ CLASS REFERENCE
   - [base_bar](https://github.com/deadlykam/CodeOptPro_Godot/wiki/base_bar)
   - [normal_bar](https://github.com/deadlykam/CodeOptPro_Godot/wiki/normal_bar)
   - [normal_bar_values](https://github.com/deadlykam/CodeOptPro_Godot/wiki/normal_bar_values)
-- Variables
-  -
+- Updates
+  - [base_update_manager](https://github.com/deadlykam/CodeOptPro_Godot/wiki/base_update_manager)
+  - [physics_process_manager_global](https://github.com/deadlykam/CodeOptPro_Godot/wiki/physics_process_manager_global)
+  - [physics_process_manager_local](https://github.com/deadlykam/CodeOptPro_Godot/wiki/physics_process_manager_local)
+  - [process_manager_global](https://github.com/deadlykam/CodeOptPro_Godot/wiki/process_manager_global)
+  - [process_manager_local](https://github.com/deadlykam/CodeOptPro_Godot/wiki/process_manager_local)
 
