@@ -17,7 +17,7 @@ _base_bar_ is the parent/base class for all the bar objects in the tool/plugin [
 # Methods
 | Return Type | Name |
 |:---|:---|
-| void | [set_max](#void-set_max-int-value#void-set_max-int-value)( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) value ) |
+| void | [set_max](#void-set_max-int-value)( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) value ) |
 | void | [set_current](#void-set_current-int-value)( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) value ) |
 | [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | [get_normal](#float-get_normal-)() |
 | void | [add](#void-add-int-value)( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) value ) |
