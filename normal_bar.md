@@ -15,4 +15,30 @@ _normal_bar_ acts like a normal bar which means that adding a value will just ad
 This method subtracts the [_value_cur](https://github.com/deadlykam/CodeOptPro_Godot/wiki/base_bar#int-_value_cur--0) with the given _value_. While subtracting the [_value_cur](https://github.com/deadlykam/CodeOptPro_Godot/wiki/base_bar#int-_value_cur--0) property will never go below 0. It will stop at 0.
 ***
 
-TODO: Give the example here
+# Example
+```
+SomeScript.gd
+
+extends Node
+@export var bar: COP_BaseBar
+
+func _ready() -> void:
+  bar.set_max(10)
+  bar.set_current(10) # Optional: If you also want to set the current value at the start but it is NOT necessary if NOT needed
+
+## This method hurts the character with the given value.
+func hurt(value: int) -> void:
+  bar.subtract(value) # Removing health by subtracting bar's current value
+
+## This method heals the character with the given value.
+func heal(value: int) -> void:
+  bar.add(value) # Adding health by adding to bar's current value
+
+## This method checks if the character is dead or NOT.
+func is_dead() -> bool:
+  return is_depleted()
+
+## This method returns the health's normal value so that the UI bar can be synced.
+func get_health_normal() -> float:
+  return bar.get_normal() # The health's normal value which is the bar's normal value
+```
