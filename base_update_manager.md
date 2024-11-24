@@ -11,6 +11,8 @@ _base_update_manager_ is the parent/base class for all the custom update manager
 
 This script is one of the most powerful feature in [CodeOptPro](https://github.com/deadlykam/CodeOptPro_Godot). It allows you to use custom update to update your script, which is the *_process(delta)* and *_physics_process(delta)*. This custom update allows you to share one *_process(delta)* or *_physics_process(delta)* method with many scripts. This in turn saves lot of performance issue as one script is handling the call for processes.
 
+This script calls the *_ready()* method. So if you extend this script and need to call the *_ready()* method then make sure to call the super class', this class, *_ready()* method.
+
 # Tutorials
 TODO: Give links
 
@@ -50,4 +52,9 @@ TODO: Give link
 ### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) _actual_num_update = 0
 This is the actual number of objects that will be updated. For more information check out the method [_validate_num_update()]().
 TODO: Give link
+***
+
+# Method Descriptions
+### void add_object ( [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) object)
+This method adds an object to the [_objects](#arraynode-_objects) array to be updated per frame. This method can also be called during run time.
 ***
