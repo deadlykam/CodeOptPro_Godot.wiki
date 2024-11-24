@@ -1,4 +1,4 @@
-**Inherits:** [base_bar](https://github.com/deadlykam/CodeOptPro_Godot/wiki/base_bar#void-set_max-int-value)
+**Inherits:** [base_bar](https://github.com/deadlykam/CodeOptPro_Godot/wiki/base_bar)
 
 **Inherited By:** [normal_bar_values](https://github.com/deadlykam/CodeOptPro_Godot/wiki/normal_bar_values)
 
