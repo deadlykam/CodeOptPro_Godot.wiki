@@ -1,0 +1,1 @@
+Welcome to the official documentation of [CodeOptPro](https://github.com/deadlykam/CodeOptPro_Godot), the simple Godot system that helps with performance and calculations. The table of contents in the sidebar should let you access the documentation for your topic of interest.
