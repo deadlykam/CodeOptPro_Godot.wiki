@@ -53,3 +53,4 @@ This method adds to the [_value_cur](#int-_value_cur--0) or the current value of
 
 **Note:** It is recommended to NOT give negative values as that will potentially make the current value go below 0. This is a bug that will be fixed in future updates and most likely negative values will be ignored by this method. Again it is recommended to NOT use subtraction in this method.
 ***
+**TODO: Continue with the rest of the methods.**
