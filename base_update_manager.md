@@ -14,7 +14,7 @@ This script is one of the most powerful feature in [CodeOptPro](https://github.c
 This script calls the *_ready()* method. So if you extend this script and need to call the *_ready()* method then make sure to call the super class', this class, *_ready()* method.
 
 # Tutorials
-TODO: Give links
+- [Tutorial Update Manager](https://github.com/deadlykam/CodeOptPro_Godot/wiki/Tutorial-Update-Manager)
 
 # Properties
 | Type | Name | Default Value |
@@ -54,8 +54,7 @@ TODO: Give links
 
 # Property Descriptions
 ### [Array](https://docs.godotengine.org/en/stable/classes/class_array.html)[[Node](https://docs.godotengine.org/en/stable/classes/class_node.html)] _objects
-This array contains all the objects whose update methods will be called in the update loop/frame. You can add them manually or read the tutorial on how to automatically add update objects to the array.
-TODO: Link all the objects here especially to the tutorials.
+This array contains all the objects whose update methods will be called in the update loop/frame. You can add them manually or read the [Tutorials](#tutorials) on how to automatically add update objects to the array.
 ***
 ### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) _num_update = 1
 Number of objects whose update methods will be called per frame. Minimum value is 1.
@@ -120,22 +119,19 @@ This is the main method that handles all the update, validation and remove logic
 Note: This method should ONLY be called by the child script in the *_process()* or *_physics_process* method.
 ***
 ### void _add_object ( [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) object )
-This method adds an object to the update manager, which is the [_objects](#arraynode-_objects) array, automatically. See the [Tutorial]() on how to add objects automatically.
+This method adds an object to the update manager, which is the [_objects](#arraynode-_objects) array, automatically. See the [Tutorials](#tutorials) on how to add objects automatically.
 
 Note: This method should NEVER be called from any scripts. It is ONLY called by the Automation logic.
-TODO: Give link
 ***
 ### void _setup ()
-This method does all the setup for the update manager. See the [Tutorial]() on how the setup works automatically.
+This method does all the setup for the update manager. See the [Tutorials](#tutorials) on how the setup works automatically.
 
 Note: This method should NEVER be called from any scripts. It is ONLY called by the Automation logic.
-TODO: Give link
 ***
 ### void _reset_data ()
-This method removes all the data from the update manager, which is the [_objects](#arraynode-_objects) array, automatically. See the [Tutorial]() on how to remove objects automatically
+This method removes all the data from the update manager, which is the [_objects](#arraynode-_objects) array, automatically. See the [Tutorials](#tutorials) on how to remove objects automatically
 
 Note: This method should NEVER be called from any scripts. It is ONLY called by the Automation logic.
-TODO: Give link
 ***
 ### void _update_object ( [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) delta )
 This method updates the update object. It will only update the object if the object's *is_active()* is true.
