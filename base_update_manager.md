@@ -46,12 +46,10 @@ A pointer that points to an object in [_objects](#arraynode-_objects) to update.
 The counter that updates the number of objects defined by [_actual_num_update](#int-_actual_num_update--0).
 ***
 ### [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) _time_delta = 0.0
-The delta value for this update manager. For more information check out the method [_calculate_time_delta()]().
-TODO: Give link
+The delta value for this update manager. For more information check out the method [_calculate_time_delta()](#void-_calculate_time_delta-).
 ***
 ### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) _actual_num_update = 0
-This is the actual number of objects that will be updated. For more information check out the method [_validate_num_update()]().
-TODO: Give link
+This is the actual number of objects that will be updated. For more information check out the method [_validate_num_update()](#void-_validate_num_update-).
 ***
 
 # Method Descriptions
