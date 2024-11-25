@@ -31,6 +31,19 @@ TODO: Give links
 # Methods
 | Return Type | Name |
 |:---|:---|
+| void | [add_object](#void-add_object--node-object-)( [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) object ) |
+| void | [remove_object](#void-remove_object--node-object-)( [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) object ) |
+| void | [remove_object_index](#void-remove_object_index--int-index-)( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) index ) |
+| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [has_object](#bool-has_object--node-object-)( [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) object ) |
+| [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | [get_time_delta](#float-get_time_delta)() |
+| [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | [get_time_delta_process](#float-get_time_delta_process)() |
+| [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | [get_time_delta_physics_process](#float-get_time_delta_physics_process)() |
+| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [get_size](#int-get_size)() |
+| [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) | [get_object_index](#node-get_object_index--int-index-)( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) index ) |
+| void | [set_enabled](#void-set_enabled--bool-is_enable-)( [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) is_enable ) |
+| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [is_enabled](#bool-is_enabled-)() |
+| void | [_update](#void-_update--float-delta-)( [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) delta ) |
+| void | [_add_object](#void-_add_object--node-object-)( [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) object ) |
 
 # Property Descriptions
 ### [Array](https://docs.godotengine.org/en/stable/classes/class_array.html)[[Node](https://docs.godotengine.org/en/stable/classes/class_node.html)] _objects
@@ -73,16 +86,16 @@ This method removes an object from the [_objects](#arraynode-_objects) array by 
 ### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) has_object ( [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) object )
 This method checks if the given _object_ has already been added or exist in the array [_objects](#arraynode-_objects) array. True means the object has been added. False means the object has NOT been added.
 ***
-### [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) get_time_delta()
+### [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) get_time_delta ()
 This method gets the time delta value from the update manager. It is the calculated delta value for this update manager. It is recommended to use this delta value per frame if the object is being updated through this update manager.
 ***
-### [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) get_time_delta_process()
+### [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) get_time_delta_process ()
 This method gets the process' delta value from this manager. It is the calculated delta value for this update manager. It is recommended to use this delta value per frame if the object is being updated through this update manger which uses the *_process* method.
 ***
-### [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) get_time_delta_physics_process()
+### [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) get_time_delta_physics_process ()
 This method gets the physics process' delta value from this manager. It is the calculated delta value for this update manager. It is recommended to use this delta value per frame if the object is being updated through this update manager which uses the *_physics_process* method.
 ***
-### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) get_size()
+### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) get_size ()
 This method gets the number of objects added to the update manager which is to the [_objects](#arraynode-_objects) array. It basically shows the number of objects being updated.
 ***
 ### [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) get_object_index ( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) index )
@@ -91,7 +104,7 @@ This method returns the _index_ object. If the index is greater than the size of
 ### void set_enabled ( [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) is_enable )
 This method enables/disables the update manager. True means to enable the update manager. False means to disable the update manager.
 ***
-### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) is_enabled()
+### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) is_enabled ()
 This method checks if the update manager is enabled.
 ***
 ### void _update ( [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) delta )
