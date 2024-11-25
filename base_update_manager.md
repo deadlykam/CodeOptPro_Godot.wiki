@@ -35,10 +35,10 @@ TODO: Give links
 | void | [remove_object](#void-remove_object--node-object-)( [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) object ) |
 | void | [remove_object_index](#void-remove_object_index--int-index-)( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) index ) |
 | [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [has_object](#bool-has_object--node-object-)( [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) object ) |
-| [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | [get_time_delta](#float-get_time_delta)() |
-| [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | [get_time_delta_process](#float-get_time_delta_process)() |
-| [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | [get_time_delta_physics_process](#float-get_time_delta_physics_process)() |
-| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [get_size](#int-get_size)() |
+| [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | [get_time_delta](#float-get_time_delta-)() |
+| [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | [get_time_delta_process](#float-get_time_delta_process-)() |
+| [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | [get_time_delta_physics_process](#float-get_time_delta_physics_process-)() |
+| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [get_size](#int-get_size-)() |
 | [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) | [get_object_index](#node-get_object_index--int-index-)( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) index ) |
 | void | [set_enabled](#void-set_enabled--bool-is_enable-)( [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) is_enable ) |
 | [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [is_enabled](#bool-is_enabled-)() |
