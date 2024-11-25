@@ -12,10 +12,14 @@
 # Properties
 | Type | Name | Default Value |
 |:---|:---|:---|
+| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [_index_status](#int-_index_status--0) | 0 |
 
 # Methods
 | Return Type | Name |
 |:---|:---|
+| void | [_physics_process](#void-_physics_process--float-delta-)( [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) delta ) |
+| void | [set_enabled](#void-set_enabled--bool-is_enable-)( [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) is_enable ) |
+| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [is_enabled](#bool-is_enabled-)() |
 
 # Property Descriptions
 ### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) _index_status = 0
@@ -30,5 +34,5 @@ This method calls the main [_update()](https://github.com/deadlykam/CodeOptPro_G
 This method enables/disables the update manager. When the update manager is enabled or disabled all the update objects are also enabled or disabled. The methods *on_enable* or *on_disable* are called when the update manager is enabled or disabled respectively
 ***
 ### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) is_enabled ()
-This method checks if the update manager is enabled or NOT. It uses Godot's method called [is_physics_processing](https://docs.godotengine.org/en/stable/classes/class_node.html#class-node-method-is-physics-processing) to check if the update manager is processing or NOT.
+This method checks if the update manager is enabled or NOT. It uses Godot's method called [is_physics_processing()](https://docs.godotengine.org/en/stable/classes/class_node.html#class-node-method-is-physics-processing) to check if the update manager is processing or NOT.
 ***
