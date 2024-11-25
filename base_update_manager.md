@@ -44,6 +44,13 @@ TODO: Give links
 | [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [is_enabled](#bool-is_enabled-)() |
 | void | [_update](#void-_update--float-delta-)( [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) delta ) |
 | void | [_add_object](#void-_add_object--node-object-)( [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) object ) |
+| void | [_setup](#void-_setup-)() |
+| void | [_reset_data](#void-_reset_data-)() |
+| void | [_update_object](#void-_update_object--float-delta-)( [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) delta ) |
+| void | [_calculate_time_delta](#void-_calculate_time_delta-)() |
+| void | [_validate_num_update](#bool-_validate_is_set_num_update-)() |
+| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [_validate_is_set_num_update](#bool-_validate_is_set_num_update-)() |
+| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [_is_update_manager](#bool-_is_update_manager-)() |
 
 # Property Descriptions
 ### [Array](https://docs.godotengine.org/en/stable/classes/class_array.html)[[Node](https://docs.godotengine.org/en/stable/classes/class_node.html)] _objects
