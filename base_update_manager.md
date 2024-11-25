@@ -55,8 +55,76 @@ TODO: Give link
 ***
 
 # Method Descriptions
-### void add_object ( [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) object)
+### void add_object ( [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) object )
 This method adds an object to the [_objects](#arraynode-_objects) array to be updated per frame. This method can also be called during run time.
 ***
+### void remove_object ( [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) object )
+This method removes an object from the [_objects](#arraynode-_objects) array.
+***
+### void remove_object_index ( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) index )
+This method removes an object from the [_objects](#arraynode-_objects) array by using the given _index_. If you know at what index the object is at then you can use this method to remove it.
+***
+### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) has_object ( [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) object )
+This method checks if the given _object_ has already been added or exist in the array [_objects](#arraynode-_objects) array. True means the object has been added. False means the object has NOT been added.
+***
+### [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) get_time_delta()
+This method gets the time delta value from the update manager. It is the calculated delta value for this update manager. It is recommended to use this delta value per frame if the object is being updated through this update manager.
+***
+### [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) get_time_delta_process()
+This method gets the process' delta value from this manager. It is the calculated delta value for this update manager. It is recommended to use this delta value per frame if the object is being updated through this update manger which uses the *_process* method.
+***
+### [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) get_time_delta_physics_process()
+This method gets the physics process' delta value from this manager. It is the calculated delta value for this update manager. It is recommended to use this delta value per frame if the object is being updated through this update manager which uses the *_physics_process* method.
+***
+### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) get_size()
+This method gets the number of objects added to the update manager which is to the [_objects](#arraynode-_objects) array. It basically shows the number of objects being updated.
+***
+### [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) get_object_index ( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) index )
+This method returns the _index_ object. If the index is greater than the size of the [_objects](#arraynode-_objects) array then the method will return null.
+***
+### void set_enabled ( [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) is_enable )
+This method enables/disables the update manager. True means to enable the update manager. False means to disable the update manager.
+***
+### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) is_enabled()
+This method checks if the update manager is enabled.
+***
+### void _update ( [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) delta )
+This is the main method that handles all the update, validation and remove logic for the update manager.
 
-TODO: Continue adding all the methods. Starting with the public ones first.
+Note: This method should ONLY be called by the child script in the *_process()* or *_physics_process* method.
+***
+### void _add_object ( [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) object )
+This method adds an object to the update manager, which is the [_objects](#arraynode-_objects) array, automatically. See the [Tutorial]() on how to add objects automatically.
+
+Note: This method should NEVER be called from any scripts. It is ONLY called by the Automation logic.
+TODO: Give link
+***
+### void _setup ()
+This method does all the setup for the update manager. See the [Tutorial]() on how the setup works automatically.
+
+Note: This method should NEVER be called from any scripts. It is ONLY called by the Automation logic.
+TODO: Give link
+***
+### void _reset_data ()
+This method removes all the data from the update manager, which is the [_objects](#arraynode-_objects) array, automatically. See the [Tutorial]() on how to remove objects automatically
+
+Note: This method should NEVER be called from any scripts. It is ONLY called by the Automation logic.
+TODO: Give link
+***
+### void _update_object ( [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) delta )
+This method updates the update object. It will only update the object if the object's *is_active()* is true.
+
+Note: This method should NEVER be called by any scripts. It is called by the [_update](#void-_update--float-delta-) method ONLY.
+***
+### void _calculate_time_delta ()
+This method calculates the accurate time delta value, [_time_delta](#float-_time_delta--00), for this update manager. This calculation is mainly needed for sending the accurate _delta_, [_time_delta](#float-_time_delta--00), value to the update objects. The [_time_delta](#float-_time_delta--00) value is calculated with the _delta_ value from the methods *_process* or *_physics_process* to give the accurate delta value. This will make sure that there are no weird results when using the _delta_ value from the update managers.
+***
+### void _validate_num_update ()
+This method calculates and selects the correct [_actual_num_update](#int-_actual_num_update--0). Basically the correct number of objects to update value is selected.
+***
+### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) _validate_is_set_num_update ()
+This method validates the [_is_set_num_update](#cop_fixedboolvar-_is_set_num_update) variable.
+***
+### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) _is_update_manager ()
+This method always sends true as the script is update manager. This method is needed for duck typing check and SHOULD NOT be OVERRIDDEN!
+***
