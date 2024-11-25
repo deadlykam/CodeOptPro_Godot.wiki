@@ -19,6 +19,14 @@ TODO: Give links
 # Properties
 | Type | Name | Default Value |
 |:---|:---|:---|
+| [Array](https://docs.godotengine.org/en/stable/classes/class_array.html)[[Node](https://docs.godotengine.org/en/stable/classes/class_node.html)] | [_objects](#arraynode-_objects) |  |
+| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [_num_update](#int-_num_update--1) | 1 |
+| [COP_FixedBoolVar](https://github.com/deadlykam/CodeOptPro_Godot/wiki/COP_FixedBoolVar) | [_is_set_num_update](#cop_fixedboolvar-_is_set_num_update) |  |
+| [Array](https://docs.godotengine.org/en/stable/classes/class_array.html)[[Node](https://docs.godotengine.org/en/stable/classes/class_node.html)] | [_remove_objects](#arraynode-_remove_objects) |  |
+| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [_pointer](#int-_pointer--0) | 0 |
+| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [_index_update](#int-_index_update--0) | 0 |
+| [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | [_time_delta](#float-_time_delta--00) | 0.0 |
+| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [_actual_num_update](#int-_actual_num_update--0) | 0 |
 
 # Methods
 | Return Type | Name |
