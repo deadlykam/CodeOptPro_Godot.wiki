@@ -9,10 +9,13 @@
 # Properties
 | Type | Name | Default Value |
 |:---|:---|:---|
+| [COP_UpdateManagerGlobalHelper](https://github.com/deadlykam/CodeOptPro_Godot/wiki/COP_UpdateManagerGlobalHelper) | [_helper](#cop_updatemanagerglobalhelper-_helper) |  |
 
 # Methods
 | Return Type | Name |
 |:---|:---|
+| void | [_ready()](#void-_ready)() |
+| void | [_setup()](#void-_setup)() |
 
 # Property Descriptions
 ### [COP_UpdateManagerGlobalHelper](https://github.com/deadlykam/CodeOptPro_Godot/wiki/COP_UpdateManagerGlobalHelper) _helper
