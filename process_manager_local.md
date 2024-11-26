@@ -4,7 +4,7 @@
 
 # Description
 
-*process_manager_local* is the update manager that uses the *_process(delta)* method to update the update manager and all of the update objects. The prefix *local* means that this update manager can only be shared locally which is by dragging and droping the object containing the script *process_manager_local* to other objects' properties.
+*process_manager_local* is the update manager that uses the *_process(delta)* method to update the update manager and all of the update objects. The prefix *local* means that this update manager can only be shared locally which is by dragging and droping the object containing the script *process_manager_local* to other object's [base_update_manager](https://github.com/deadlykam/CodeOptPro_Godot/wiki/base_update_manager) properties.
 
 # Tutorials
 - [Tutorial Update Manager](https://github.com/deadlykam/CodeOptPro_Godot/wiki/Tutorial-Update-Manager)
