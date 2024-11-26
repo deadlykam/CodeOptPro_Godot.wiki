@@ -116,27 +116,27 @@ This method checks if the update manager is enabled.
 ### void _update ( [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) delta )
 This is the main method that handles all the update, validation and remove logic for the update manager.
 
-Note: This method should ONLY be called by the child script in the *_process()* or *_physics_process* method.
+**Note:** This method should ONLY be called by the child script in the *_process()* or *_physics_process* method.
 ***
 ### void _add_object ( [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) object )
 This method adds an object to the update manager, which is the [_objects](#arraynode-_objects) array, automatically. See the [Tutorials](#tutorials) on how to add objects automatically.
 
-Note: This method should NEVER be called from any scripts. It is ONLY called by the Automation logic.
+**Note:** This method should NEVER be called from any scripts. It is ONLY called by the Automation logic.
 ***
 ### void _setup ()
 This method does all the setup for the update manager. See the [Tutorials](#tutorials) on how the setup works automatically.
 
-Note: This method should NEVER be called from any scripts. It is ONLY called by the Automation logic. ONLY child scripts can override this method. If it is overridden by child scripts then make sure to call the *super._setup()* method as well to avoid any weird results.
+**Note:** This method should NEVER be called from any scripts. It is ONLY called by the Automation logic. ONLY child scripts can override this method. If it is overridden by child scripts then make sure to call the *super._setup()* method as well to avoid any weird results.
 ***
 ### void _reset_data ()
 This method removes all the data from the update manager, which is the [_objects](#arraynode-_objects) array, automatically. See the [Tutorials](#tutorials) on how to remove objects automatically
 
-Note: This method should NEVER be called from any scripts. It is ONLY called by the Automation logic.
+**Note:** This method should NEVER be called from any scripts. It is ONLY called by the Automation logic.
 ***
 ### void _update_object ( [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) delta )
 This method updates the update object. It will only update the object if the object's *is_active()* is true.
 
-Note: This method should NEVER be called by any scripts. It is called by the [_update](#void-_update--float-delta-) method ONLY.
+**Note:** This method should NEVER be called by any scripts. It is called by the [_update](#void-_update--float-delta-) method ONLY.
 ***
 ### void _calculate_time_delta ()
 This method calculates the accurate time delta value, [_time_delta](#float-_time_delta--00), for this update manager. This calculation is mainly needed for sending the accurate _delta_, [_time_delta](#float-_time_delta--00), value to the update objects. The [_time_delta](#float-_time_delta--00) value is calculated with the _delta_ value from the methods *_process* or *_physics_process* to give the accurate delta value. This will make sure that there are no weird results when using the _delta_ value from the update managers.
