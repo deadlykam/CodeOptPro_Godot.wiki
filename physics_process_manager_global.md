@@ -33,5 +33,5 @@ This is the method where the [_helper](#cop_updatemanagerglobalhelper-_helper) s
 ### void _setup ()
 This method sets up the [_helper](#cop_updatemanagerglobalhelper-_helper) property automatically which is handled by the Automation logic.
 
-**Note:** This method should NEVER be called by any other script. It can only be overridden by child scripts. If it is overridden by child scripts then make sure to call the *super._setup()* method as well to avoid any weird results. Also make sure that the [_helper](#cop_updatemanagerglobalhelper-_helper) is NOT null otherwise the Automation logic will stop working.
+**Note:** This method should NEVER be called by any other script. It can only be overridden by child scripts. If it is overridden by child scripts then make sure to call the *super._setup()* method as well to avoid any weird results. Also make sure that the [_helper](#cop_updatemanagerglobalhelper-_helper) property is NOT null otherwise the Automation logic will stop working.
 ***
