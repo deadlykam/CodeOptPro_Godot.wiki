@@ -12,10 +12,14 @@ This class stores and shares the reference to a [base_update_manager](https://gi
 # Properties
 | Type | Name | Default Value |
 |:---|:---|:---|
+| [COP_UpdateManager](https://github.com/deadlykam/CodeOptPro_Godot/wiki/base_update_manager) | [_manager](#cop_updatemanager-_manager) |  |
 
 # Methods
 | Return Type | Name |
 |:---|:---|
+| void | [set_manager](#void-set_manager--cop_updatemanager-manager-)( [COP_UpdateManager](https://github.com/deadlykam/CodeOptPro_Godot/wiki/base_update_manager) manager ) |
+| [COP_UpdateManager](https://github.com/deadlykam/CodeOptPro_Godot/wiki/base_update_manager) | [get_manager](#cop_updatemanager-get_manager-)() |
+| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [has_manager](#bool-has_manager-)() |
 
 # Property Descriptions
 ### [COP_UpdateManager](https://github.com/deadlykam/CodeOptPro_Godot/wiki/base_update_manager) _manager
