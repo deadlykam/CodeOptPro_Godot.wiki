@@ -126,7 +126,7 @@ Note: This method should NEVER be called from any scripts. It is ONLY called by 
 ### void _setup ()
 This method does all the setup for the update manager. See the [Tutorials](#tutorials) on how the setup works automatically.
 
-Note: This method should NEVER be called from any scripts. It is ONLY called by the Automation logic.
+Note: This method should NEVER be called from any scripts. It is ONLY called by the Automation logic. ONLY child scripts can override this method. If it is overridden by child scripts then make sure to call the *super._setup()* method as well to avoid any weird results.
 ***
 ### void _reset_data ()
 This method removes all the data from the update manager, which is the [_objects](#arraynode-_objects) array, automatically. See the [Tutorials](#tutorials) on how to remove objects automatically
