@@ -1,8 +1,8 @@
-TUTORIALS
+### **TUTORIALS**
 - [Tutorial Update Manager](https://github.com/deadlykam/CodeOptPro_Godot/wiki/Tutorial-Update-Manager)
 - [Tutorial Variable Creator](https://github.com/deadlykam/CodeOptPro_Godot/wiki/Tutorial-Variable-Creator)
 
-CLASS REFERENCE
+### **CLASS REFERENCE**
 - Bars
   - [base_bar](https://github.com/deadlykam/CodeOptPro_Godot/wiki/base_bar)
   - [normal_bar](https://github.com/deadlykam/CodeOptPro_Godot/wiki/normal_bar)
