@@ -1,3 +1,5 @@
+**Class Name:** COP_BaseBar
+
 **Inherits:** [Node](https://docs.godotengine.org/en/stable/classes/class_node.html)
 
 **Inherited By:** [normal_bar](https://github.com/deadlykam/CodeOptPro_Godot/wiki/normal_bar)
