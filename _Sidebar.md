@@ -1,3 +1,7 @@
+TUTORIALS
+- [Tutorial Update Manager](https://github.com/deadlykam/CodeOptPro_Godot/wiki/Tutorial-Update-Manager)
+- [Tutorial Variable Creator](https://github.com/deadlykam/CodeOptPro_Godot/wiki/Tutorial-Variable-Creator)
+
 CLASS REFERENCE
 - Bars
   - [base_bar](https://github.com/deadlykam/CodeOptPro_Godot/wiki/base_bar)
@@ -6,6 +10,11 @@ CLASS REFERENCE
 - Resources
   - Managers
     - [cop_update_manager_global_helper](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_update_manager_global_helper)
+- Script Templates
+  - Node
+    - [COP_auto_setup_object_template](https://github.com/deadlykam/CodeOptPro_Godot/wiki/COP_auto_setup_object_template)
+    - [COP_update_object_global_template](https://github.com/deadlykam/CodeOptPro_Godot/wiki/COP_update_object_global_template)
+    - [COP_update_object_local_template](https://github.com/deadlykam/CodeOptPro_Godot/wiki/COP_update_object_local_template)
 - Updates
   - [base_update_manager](https://github.com/deadlykam/CodeOptPro_Godot/wiki/base_update_manager)
   - [physics_process_manager_global](https://github.com/deadlykam/CodeOptPro_Godot/wiki/physics_process_manager_global)
