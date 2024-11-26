@@ -36,7 +36,7 @@ This is the method that will be called per frame by the update manager which als
 ### void set_active ( [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) is_enable )
 This method activates/deactivates this update object. Your logic for how the update object will be activated and deactivated MUST go here.
 
-**Note:** Deactivating an update object will make the update manager NOT call the update object's [update(delta)](#void-update--float-delta-). This will make the update manager skip the deactivated update object which in turn will save performance because the update object's logic will NOT be called. The update manager also uses the method [is_active()]() to check if the update object is active or NOT.
+**Note:** Deactivating an update object will make the update manager NOT call the update object's [update(delta)](#void-update--float-delta-). This will make the update manager skip the deactivated update object which in turn will save performance because the update object's logic will NOT be called. The update manager also uses the method [is_active()](#bool-is_active-) to check if the update object is active or NOT.
 ***
 ### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) is_active ()
 This method is checked by the update manager to see if this update object is active or NOT. Give the logic here that will tell the update manager if the update object is active or NOT. True means active update object. False means deactive update object.
