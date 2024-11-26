@@ -123,6 +123,36 @@ func some_method(object: Node) -> void:
 - **[bool is_enabled()](https://github.com/deadlykam/CodeOptPro_Godot/wiki/base_update_manager#bool-is_enabled-):** This method checks if the update manager is enabled or NOT.
 
 # Auto Setup Objects
-This feature allows objects to be setup automatically during the auto setup process in the editor mode. This helps with certain tasks like automatically populating an array with objects. If you haven't copied the folder _script_templates_ to the main folder _res://_ then do that now as that contains the script template for _auto setup object_ called _COP_auto_setup_object_template.gd_ under _Node_. To declare an object as _auto setup object_ is easy. You can create a new script using the script template _COP_auto_setup_object_template.gd_ or add the methods _func auto_setup() -> void:_ and _func _is_auto_setup_object() -> bool:_ and _@tool_ to an existing script. The _auto setup object_ can extend from any other script as long as that script is a child of _Node_ object. These two methods will make the script an _auto setup object_. Let me explain what each me method does.
+This feature allows objects to be setup automatically during the auto setup process in the editor mode. This helps with certain tasks like automatically populating an array with objects. If you haven't copied the folder _script_templates_ to the main folder _res://_ then do that now as that contains the script template for _auto setup object_ called [COP_auto_setup_object_template](https://github.com/deadlykam/CodeOptPro_Godot/wiki/COP_auto_setup_object_template) under _Node_. To declare an object as _auto setup object_ is easy. You can create a new script using the script template [COP_auto_setup_object_template](https://github.com/deadlykam/CodeOptPro_Godot/wiki/COP_auto_setup_object_template) or add the methods *func auto_setup() -> void:* and *func _is_auto_setup_object() -> bool:* and *@tool* to an existing script. The _auto setup object_ can extend from any other script as long as that script is a child of _Node_ object. These two methods will make the script an _auto setup object_. Let me explain what each method does.
+- **[void auto_setup()](https://github.com/deadlykam/CodeOptPro_Godot/wiki/COP_auto_setup_object_template#void-auto_setup-):** This method is called during the auto setup process and this is where all the logic for auto setup should be placed.
+- **[bool _is_auto_setup_object()](https://github.com/deadlykam/CodeOptPro_Godot/wiki/COP_auto_setup_object_template#bool-_is_auto_setup_object-):** This method is used by the auto setup process to check if the object is an auto setup object. This method MUST NOT be changed or overridden.
 
-TODO: Link the auto setup template
+Below I am sharing a very simple code on how to use the _auto setup object_. This code just populates the Arrya[Node] with children from a Node.
+```
+@tool
+extends Node
+
+@export var _object_holder: Node
+@export var _some_objects: Array[Node]
+
+var _index: int
+
+## This method handles all the setup that needs to be done during 
+## automation setup process.
+func auto_setup() -> void:
+	_some_objects.clear() # Making sure every auto setup process the array is cleared so no duplication occurs
+	_index = 0
+	while _index < _object_holder.get_child_count(): # Loop for populating the array from the given Node
+		_some_objects.append(_object_holder.get_child(_index))
+		_index += 1
+
+#region The logic in this section MUST NOT BE CHANGED OR OVERRIDDEN!
+## This method always sends true as the script is an auto setup object.
+## This method is needed for duck typing check and SHOULD NOT BE
+## OVERRIDDEN OR CHANGED!
+func _is_auto_setup_object() -> bool:
+    return true
+#endregion
+```
+If you want to you can also make any _update objects_ to be _auto setup objects_ as well just by adding the methods _void func auto_setup()_ and _bool _is_auto_setup_object()_ to the _update object_ script. That way the object will be both _update object_ and _auto setup object_.
+***
