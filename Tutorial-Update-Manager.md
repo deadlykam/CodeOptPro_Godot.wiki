@@ -88,4 +88,18 @@ func _is_update_object():
 When this script runs it will just show the value of the counter going up. Create a new Node in the example scene and attach this script to it.
 
 # Auto Setup
-The final step is to use the Auto Setup plugin to setup the update managers and update objects. Enable the Auto Setup plugin from the Plugins tabs in the Project Settings.
+The final step is to use the _Auto Setup_ plugin to setup the update managers and update objects. Enable the _Auto Setup_ plugin from the _Plugins_ tabs in the _Project Settings_.
+| ![Variable-Creator1.png](https://imgur.com/kT1co7u.png) | 
+|:--:| 
+| *Auto Setup* |
+
+- a. **Run Project** - This will run the auto setup and then play the project which is the main scene.
+- b. **Run Current Scene** - This will run the auto setup and then play the edited scene which is the currently active scene.
+- c. **Manual Setup** - This will only run auto setup.
+- d. **Log** - Here the logs will be shown for the auto setup process.
+- e. **Auto Save (Current Scene)** - If enabled then the current scene will be automatically saved once the auto setup process is done. It is recommended to keep it enabled so that if you forget to save the scene then this will do the saving for you.
+
+Before using the _Auto Setup_ plugin we must first setup the update managers and the update objects. If you have used local update manager then there is nothing needed to setup the update manager but if you have used global update manager then you must set the _Helper_. You can either select or drag and drop the _default_update_manager_, which is found in this path _res://addons/kamran_wali/code_opt_pro/variables/_, or you can create a new [cop_update_manager_global_helper](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_update_manager_global_helper) through the [Variable Creator](). In this example we will use the default one if global update manager is used. Now we need to setup the update object. Select the update object. If local update object is used then drag and drop the update manager into the _Update Manager_ field in the update object. If global update object is used then either select the _defaul_update_manager_ or the one you created. Finally make sure the _Is Active_ flag is true.
+
+Alright. We done setting up the update manager and update objects. Now in the _Auto Setup_ plugin press the _Run Current Scene_ button. If everything is alright then this should start the auto setup process and then run the scene. Once the scene runs you will see the _Counter_ value going up in the _Output_. You will also notice in the _Auto Setup_ plugin that the _Log_ has been updated showing all the process of the auto setup.
+***
