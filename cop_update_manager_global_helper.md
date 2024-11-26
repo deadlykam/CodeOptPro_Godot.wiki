@@ -1,4 +1,4 @@
-Class Name: COP_UpdateManagerGlobalHelper
+**Class Name:** COP_UpdateManagerGlobalHelper
 
 **Inherits:** [Resource](https://docs.godotengine.org/en/stable/classes/class_resource.html)
 
