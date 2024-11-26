@@ -1,6 +1,6 @@
 **Inherits:** [base_update_manager](https://github.com/deadlykam/CodeOptPro_Godot/wiki/base_update_manager)
 
-**Inherited By:** [physics_process_manager_global](https://github.com/deadlykam/CodeOptPro_Godot/wiki/process_manager_global)
+**Inherited By:** [process_manager_global](https://github.com/deadlykam/CodeOptPro_Godot/wiki/process_manager_global)
 
 # Description
 
@@ -12,10 +12,14 @@
 # Properties
 | Type | Name | Default Value |
 |:---|:---|:---|
+| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [_index_status](#int-_index_status--0) | 0 |
 
 # Methods
 | Return Type | Name |
 |:---|:---|
+| void | [_process](#void-_process--float-delta-)( [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) delta ) |
+| void | [set_enabled](#void-set_enabled--bool-is_enable-)( [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) is_enable ) |
+| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [is_enabled](#bool-is_enabled-)() |
 
 # Property Descriptions
 ### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) _index_status = 0
