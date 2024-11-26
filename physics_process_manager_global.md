@@ -14,8 +14,8 @@
 # Methods
 | Return Type | Name |
 |:---|:---|
-| void | [_ready](#void-_ready)() |
-| void | [_setup](#void-_setup)() |
+| void | [_ready](#void-_ready-)() |
+| void | [_setup](#void-_setup-)() |
 
 # Property Descriptions
 ### [COP_UpdateManagerGlobalHelper](https://github.com/deadlykam/CodeOptPro_Godot/wiki/COP_UpdateManagerGlobalHelper) _helper
