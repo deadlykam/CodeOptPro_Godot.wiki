@@ -11,10 +11,18 @@
 # Properties
 | Type | Name | Default Value |
 |:---|:---|:---|
+| [COP_UpdateManagerGlobalHelper](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_update_manager_global_helper) | [update_manager](#cop_updatemanagerglobalhelper-update_manager) |  |
 
 # Methods
 | Return Type | Name |
 |:---|:---|
+| void | [update](#void-update--float-delta-)( [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) delta ) |
+| void | [set_active](#void-set_active--bool-is_enable-)( [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) is_enable ) |
+| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [is_active](#bool-is_active-)() |
+| void | [on_enable](#void-on_enable-)() |
+| void | [on_disable](#void-on_disable-)() |
+| void | [_add_self_to_manager](#void-_add_self_to_manager-)() |
+| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [_is_update_object](#bool-_is_update_object-)() |
 
 # Property Descriptions
 ### [COP_UpdateManagerGlobalHelper](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_update_manager_global_helper) update_manager
