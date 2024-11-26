@@ -9,7 +9,7 @@
 # Properties
 | Type | Name | Default Value |
 |:---|:---|:---|
-| [cop_update_manager_global_helper](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_update_manager_global_helper) | [_helper](#cop_updatemanagerglobalhelper-_helper) |  |
+| [COP_UpdateManagerGlobalHelper](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_update_manager_global_helper) | [_helper](#cop_updatemanagerglobalhelper-_helper) |  |
 
 # Methods
 | Return Type | Name |
@@ -18,7 +18,7 @@
 | void | [_setup](#void-_setup-)() |
 
 # Property Descriptions
-### [cop_update_manager_global_helper](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_update_manager_global_helper) _helper
+### [COP_UpdateManagerGlobalHelper](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_update_manager_global_helper) _helper
 This is the property that stores the reference to this update manager so that other scripts can use this update manager by using the resource reference only. This is helpful in a way that the user do NOT need to go around search for which node object in the scene contains the update manager. They can just set the [cop_update_manager_global_helper](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_update_manager_global_helper) resource reference.
 
 **Note:** Any class that contains the word *_helper* means it is the script that stores a reference of itself into the *_helper* properties. Other scripts wanting to use this reference resource should name the property *_manager* or *_manager_somethingelse*. This is just my convention.
