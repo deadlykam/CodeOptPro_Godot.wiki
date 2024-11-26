@@ -1,4 +1,5 @@
 ### **TUTORIALS**
+- [Tutorial Debug](https://github.com/deadlykam/CodeOptPro_Godot/wiki/Tutorial-Debug)
 - [Tutorial Update Manager](https://github.com/deadlykam/CodeOptPro_Godot/wiki/Tutorial-Update-Manager)
 - [Tutorial Variable Creator](https://github.com/deadlykam/CodeOptPro_Godot/wiki/Tutorial-Variable-Creator)
 
