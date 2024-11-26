@@ -102,4 +102,27 @@ The final step is to use the _Auto Setup_ plugin to setup the update managers an
 Before using the _Auto Setup_ plugin we must first setup the update managers and the update objects. If you have used local update manager then there is nothing needed to setup the update manager but if you have used global update manager then you must set the _Helper_. You can either select or drag and drop the _default_update_manager_, which is found in this path _res://addons/kamran_wali/code_opt_pro/variables/_, or you can create a new [cop_update_manager_global_helper](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_update_manager_global_helper) through the [Variable Creator](). In this example we will use the default one if global update manager is used. Now we need to setup the update object. Select the update object. If local update object is used then drag and drop the update manager into the _Update Manager_ field in the update object. If global update object is used then either select the _defaul_update_manager_ or the one you created. Finally make sure the _Is Active_ flag is true.
 
 Alright. We done setting up the update manager and update objects. Now in the _Auto Setup_ plugin press the _Run Current Scene_ button. If everything is alright then this should start the auto setup process and then run the scene. Once the scene runs you will see the _Counter_ value going up in the _Output_. You will also notice in the _Auto Setup_ plugin that the _Log_ has been updated showing all the process of the auto setup.
-***
+
+# Update Manager Runtime Functions/Methods
+I have also added some runtime methods for the update manager. This will help tremendously during runtime of the game. Below are the methods:
+- **[void add_object(Node object)](https://github.com/deadlykam/CodeOptPro_Godot/wiki/base_update_manager#void-add_object--node-object-):** This method adds a new object to the update manager. _Also please do NOT confuse this method with the private method [_add_object(Node object)](https://github.com/deadlykam/CodeOptPro_Godot/wiki/base_update_manager#void-_add_object--node-object-) as this private method does NOT handle some of the validation checks and is ONLY used by the automation script._ If you don't want any duplicate objects added then make sure to check using the method [has_object(Node object)](https://github.com/deadlykam/CodeOptPro_Godot/wiki/base_update_manager#bool-has_object--node-object-) before calling the [void add_object(Node object)](https://github.com/deadlykam/CodeOptPro_Godot/wiki/base_update_manager#void-add_object--node-object-) method. Below is a small example of avoiding duplicate object addition when adding object to update manager.
+```
+extends Node
+
+@export var update_manager: COP_UpdateManager
+
+func some_method(object: Node) -> void:
+	if !update_manager.has_object(object): # Checking if the object does NOT exist in the Update Manager
+		update_manager.add_object(object)
+```
+- **[void remove_object(Node)](https://github.com/deadlykam/CodeOptPro_Godot/wiki/base_update_manager#void-remove_object--node-object-):** This method removes the given object. _Note: When calling this method the update method will stop working till all remove actions are done. If number of remove objects are small then the update pause won't be noticable. It is recommended NOT to call this method every frame._
+- **[void remove_object_index(int)](https://github.com/deadlykam/CodeOptPro_Godot/wiki/base_update_manager#void-remove_object_index--int-index-):** This method removes an object using an int index value. _Note: When calling this method the update method will stop working till all remove actions are done. If number of remove objects are small then the update pause won't be noticable. It is recommended NOT to call this method every frame._
+- **[int get_size()](https://github.com/deadlykam/CodeOptPro_Godot/wiki/base_update_manager#int-get_size-):** This method gets the number of objects added to the update manager.
+- **[Node get_object_index(int)](https://github.com/deadlykam/CodeOptPro_Godot/wiki/base_update_manager#node-get_object_index--int-index-):** This method gets the indexth object. If the index value given is higher than the size of the update object array then a null object will be returned.
+- **[void set_enabled(bool)](https://github.com/deadlykam/CodeOptPro_Godot/wiki/base_update_manager#void-set_enabled--bool-is_enable-):** This method enables/disables the update manager. True means to enable and false means to disable. If disabled then another script MUST be used to enable it.
+- **[bool is_enabled()](https://github.com/deadlykam/CodeOptPro_Godot/wiki/base_update_manager#bool-is_enabled-):** This method checks if the update manager is enabled or NOT.
+
+# Auto Setup Objects
+This feature allows objects to be setup automatically during the auto setup process in the editor mode. This helps with certain tasks like automatically populating an array with objects. If you haven't copied the folder _script_templates_ to the main folder _res://_ then do that now as that contains the script template for _auto setup object_ called _COP_auto_setup_object_template.gd_ under _Node_. To declare an object as _auto setup object_ is easy. You can create a new script using the script template _COP_auto_setup_object_template.gd_ or add the methods _func auto_setup() -> void:_ and _func _is_auto_setup_object() -> bool:_ and _@tool_ to an existing script. The _auto setup object_ can extend from any other script as long as that script is a child of _Node_ object. These two methods will make the script an _auto setup object_. Let me explain what each me method does.
+
+TODO: Link the auto setup template
