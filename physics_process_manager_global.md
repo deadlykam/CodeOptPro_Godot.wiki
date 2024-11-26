@@ -26,7 +26,7 @@ This is the property that stores the reference to this update manager so that ot
 
 # Method Descriptions
 ### void _ready ()
-This is the method where the [_helper](#cop_updatemanagerglobalhelper-_helper) script is set to this update manager, which is self.
+This is the method where the [_helper](#cop_updatemanagerglobalhelper-_helper) property is set to this update manager, which is self.
 
 **Note:** If your child script need the *_ready()* then make sure that the child script also calls the *super._ready()*. This will make sure to avoid weird results.
 ***
