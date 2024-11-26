@@ -6,13 +6,13 @@ _normal_bar_values_ is similar to [normal_bar](https://github.com/deadlykam/Code
 # Properties
 | Type | Name | Default Value |
 |:---|:---|:---|
-| [COP_FixedFloatVar](https://github.com/deadlykam/CodeOptPro_Godot/wiki/COP_FixedFloatVar) | [_max](#cop_fixedfloatvar-_max) |  |
-| [COP_FixedBoolVar](https://github.com/deadlykam/CodeOptPro_Godot/wiki/COP_FixedBoolVar) | [_is_set_cur_value](#cop_fixedboolvar-_is_set_cur_value) |  |
+| [COP_FixedFloatVar](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_fixed_float_var) | [_max](#cop_fixedfloatvar-_max) |  |
+| [COP_FixedBoolVar](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_fixed_bool_var) | [_is_set_cur_value](#cop_fixedboolvar-_is_set_cur_value) |  |
 
 # Property Descriptions
-### [COP_FixedFloatVar](https://github.com/deadlykam/CodeOptPro_Godot/wiki/COP_FixedFloatVar) _max
+### [COP_FixedFloatVar](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_fixed_float_var) _max
 The maximum value for the bar. This value will be set in the _ready() method.
 ***
-### [COP_FixedBoolVar](https://github.com/deadlykam/CodeOptPro_Godot/wiki/COP_FixedBoolVar) _is_set_cur_value
+### [COP_FixedBoolVar](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_fixed_bool_var) _is_set_cur_value
 Flag to check if to set the current value to max in the _ready() method or NOT. True means to set the current value to max. False means to NOT set the current value to max.
 ***
