@@ -61,5 +61,5 @@ This method adds this update object to the referenced [update_manager](#cop_upda
 ### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) _is_update_object ()
 This method checks if the object is an update object, which it is, and always returns true. This is needed by the Automation logic to use duck typing to check if the object is an update object.
 
-**Note:** This method should NOT be overridden or changed because it used by the Automation logic to check if the object is an update object.
+**Note:** This method should NOT be overridden or changed because it is used by the Automation logic to check if the object is an update object.
 ***
