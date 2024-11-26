@@ -154,5 +154,5 @@ func _is_auto_setup_object() -> bool:
     return true
 #endregion
 ```
-If you want to you can also make any _update objects_ to be _auto setup objects_ as well just by adding the methods _void func auto_setup()_ and _bool _is_auto_setup_object()_ to the _update object_ script. That way the object will be both _update object_ and _auto setup object_.
+If you want to you can also make any _update objects_ to be _auto setup objects_ as well just by adding the methods *void func auto_setup()* and *bool _is_auto_setup_object()* to the _update object_ script. That way the object will be both _update object_ and _auto setup object_.
 ***
