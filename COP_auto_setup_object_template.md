@@ -11,13 +11,15 @@
 # Methods
 | Return Type | Name |
 |:---|:---|
+| void | [auto_setup](#void-auto_setup-)() |
+| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [_is_auto_setup_object](#bool-_is_auto_setup_object-)() |
 
 # Method Descriptions
 ### void auto_setup ()
 This method handles all the setup that needs to be done during automation setup process.
 **Note:** This method is ONLY called by the Automation logic.
 ***
-### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) _is_auto_setup_object()
+### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) _is_auto_setup_object ()
 This method checks if the object is an auto setup object, which it is, and always returns true. This is needed by the Automation logic to use duck typing to check if the object is an auto setup object.
 
 **Note:** This method should NOT be overridden or changed because it is used by the Automation logic to check if the object is an auto setup object.
