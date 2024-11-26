@@ -85,6 +85,8 @@ This method adds an object to the [_objects](#arraynode-_objects) array to be up
 ***
 ### void remove_object ( [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) object )
 This method removes an object from the [_objects](#arraynode-_objects) array.
+
+**Note:** When this method is called then the update method will stop working till all remove actions are done which is when [_remove_objects](#arraynode-_remove_objects) array is empty. If number of remove objects are small then the update pause will NOT be noticable. It is recommended NOT to call this method every frame.
 ***
 ### void remove_object_index ( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) index )
 This method removes an object from the [_objects](#arraynode-_objects) array by using the given _index_. If you know at what index the object is at then you can use this method to remove it.
