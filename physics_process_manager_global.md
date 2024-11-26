@@ -1,7 +1,7 @@
 **Inherits:** [physics_process_manager_local](https://github.com/deadlykam/CodeOptPro_Godot/wiki/physics_process_manager_local)
 
 # Description
-*physics_process_manager_global* is the update manager that uses the *_physics_process(delta)* method to update the update manager and all of the update objects. The prefix *global* means that this update manager can only be shared globally which is by creating a [COP_UpdateManagerGlobalHelper](https://github.com/deadlykam/CodeOptPro_Godot/wiki/COP_UpdateManagerGlobalHelper) resource file and then dragging and dropping, or by selecting it from the drop down list, the resource reference into the other object's [COP_UpdateManagerGlobalHelper](https://github.com/deadlykam/CodeOptPro_Godot/wiki/COP_UpdateManagerGlobalHelper) properties.
+*physics_process_manager_global* is the update manager that uses the *_physics_process(delta)* method to update the update manager and all of the update objects. The prefix *global* means that this update manager can only be shared globally which is by creating a [cop_update_manager_global_helper](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_update_manager_global_helper) resource file and then dragging and dropping, or by selecting it from the drop down list, the resource reference into the other object's [cop_update_manager_global_helper](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_update_manager_global_helper) properties.
 
 # Tutorials
 - [Tutorial Update Manager](https://github.com/deadlykam/CodeOptPro_Godot/wiki/Tutorial-Update-Manager)
@@ -9,7 +9,7 @@
 # Properties
 | Type | Name | Default Value |
 |:---|:---|:---|
-| [COP_UpdateManagerGlobalHelper](https://github.com/deadlykam/CodeOptPro_Godot/wiki/COP_UpdateManagerGlobalHelper) | [_helper](#cop_updatemanagerglobalhelper-_helper) |  |
+| [cop_update_manager_global_helper](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_update_manager_global_helper) | [_helper](#cop_updatemanagerglobalhelper-_helper) |  |
 
 # Methods
 | Return Type | Name |
@@ -18,8 +18,8 @@
 | void | [_setup](#void-_setup-)() |
 
 # Property Descriptions
-### [COP_UpdateManagerGlobalHelper](https://github.com/deadlykam/CodeOptPro_Godot/wiki/COP_UpdateManagerGlobalHelper) _helper
-This is the property that stores the reference to this update manager so that other scripts can use this update manager by using the resource reference only. This is helpful in a way that the user do NOT need to go around search for which node object in the scene contains the update manager. They can just set the [COP_UpdateManagerGlobalHelper](https://github.com/deadlykam/CodeOptPro_Godot/wiki/COP_UpdateManagerGlobalHelper) resource reference.
+### [cop_update_manager_global_helper](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_update_manager_global_helper) _helper
+This is the property that stores the reference to this update manager so that other scripts can use this update manager by using the resource reference only. This is helpful in a way that the user do NOT need to go around search for which node object in the scene contains the update manager. They can just set the [cop_update_manager_global_helper](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_update_manager_global_helper) resource reference.
 
 **Note:** Any class that contains the word *_helper* means it is the script that stores a reference of itself into the *_helper* properties. Other scripts wanting to use this reference resource should name the property *_manager* or *_manager_somethingelse*. This is just my convention.
 ***
