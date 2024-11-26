@@ -21,7 +21,7 @@ This script calls the *_ready()* method. So if you extend this script and need t
 |:---|:---|:---|
 | [Array](https://docs.godotengine.org/en/stable/classes/class_array.html)[[Node](https://docs.godotengine.org/en/stable/classes/class_node.html)] | [_objects](#arraynode-_objects) |  |
 | [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [_num_update](#int-_num_update--1) | 1 |
-| [COP_FixedBoolVar](https://github.com/deadlykam/CodeOptPro_Godot/wiki/COP_FixedBoolVar) | [_is_set_num_update](#cop_fixedboolvar-_is_set_num_update) |  |
+| [COP_FixedBoolVar](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_fixed_bool_var) | [_is_set_num_update](#cop_fixedboolvar-_is_set_num_update) |  |
 | [Array](https://docs.godotengine.org/en/stable/classes/class_array.html)[[Node](https://docs.godotengine.org/en/stable/classes/class_node.html)] | [_remove_objects](#arraynode-_remove_objects) |  |
 | [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [_pointer](#int-_pointer--0) | 0 |
 | [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [_index_update](#int-_index_update--0) | 0 |
@@ -60,7 +60,7 @@ This array contains all the objects whose update methods will be called in the u
 Number of objects whose update methods will be called per frame. Minimum value is 1.
 Example: If the value is set to 10 then 10 objects will be updated per frame.
 ***
-### [COP_FixedBoolVar](https://github.com/deadlykam/CodeOptPro_Godot/wiki/COP_FixedBoolVar) _is_set_num_update
+### [COP_FixedBoolVar](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_fixed_bool_var) _is_set_num_update
 This flag enables/disables auto number of update setup. If true then number of update will be set automatically. If null or false then the user needs to give value to the [_num_update](#int-_num_update--1).
 ***
 ### [Array](https://docs.godotengine.org/en/stable/classes/class_array.html)[[Node](https://docs.godotengine.org/en/stable/classes/class_node.html)] _remove_objects
