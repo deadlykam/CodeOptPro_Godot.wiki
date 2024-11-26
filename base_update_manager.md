@@ -1,4 +1,4 @@
-Class Name: COP_UpdateManager
+**Class Name:** COP_UpdateManager
 
 **Inherits:** [Node](https://docs.godotengine.org/en/stable/classes/class_node.html)
 
