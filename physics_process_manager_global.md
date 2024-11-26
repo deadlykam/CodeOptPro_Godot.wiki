@@ -14,8 +14,8 @@
 # Methods
 | Return Type | Name |
 |:---|:---|
-| void | [_ready()](#void-_ready)() |
-| void | [_setup()](#void-_setup)() |
+| void | [_ready](#void-_ready)() |
+| void | [_setup](#void-_setup)() |
 
 # Property Descriptions
 ### [COP_UpdateManagerGlobalHelper](https://github.com/deadlykam/CodeOptPro_Godot/wiki/COP_UpdateManagerGlobalHelper) _helper
@@ -25,12 +25,12 @@ Note: Any class that contains the word *_helper* means it is the script that sto
 ***
 
 # Method Descriptions
-### void _ready()
+### void _ready ()
 This is the method where the [_helper](#cop_updatemanagerglobalhelper-_helper) script is set to this update manager, which is self.
 
 Note: If your child script need the *_ready()* then make sure that the child script also calls the *super._ready()*. This will make sure to avoid weird results.
 ***
-### void _setup()
+### void _setup ()
 This method sets up the [_helper](#cop_updatemanagerglobalhelper-_helper) property automatically which is handled by the Automation logic.
 
 Note: This method should NEVER be called by any other script. It can only be overridden by child scripts. If it is overridden by child scripts then make sure to call the *super._setup()* method as well to avoid any weird results.
