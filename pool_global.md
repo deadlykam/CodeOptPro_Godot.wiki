@@ -9,10 +9,12 @@ This pool object manager uses [physics_process_manager_global](https://github.co
 # Properties
 | Type | Name | Default Value |
 |:---|:---|:---|
+| [COP_UpdateManagerGlobalHelper](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_update_manager_global_helper) | [update_manager](#cop_updatemanagerglobalhelper-update_manager) |  |
 
 # Methods
 | Return Type | Name |
 |:---|:---|
+| void | [_add_self_to_manager](#void-_add_self_to_manager-) |
 
 # Property Descriptions
 ### [COP_UpdateManagerGlobalHelper](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_update_manager_global_helper) update_manager
