@@ -1,6 +1,6 @@
 **Inherits:** [base_pool](https://github.com/deadlykam/CodeOptPro_Godot/wiki/base_pool)
 
-**Inherited by:** [COP_pool_manager_local_template](https://github.com/deadlykam/CodeOptPro_Godot/wiki/COP_pool_manager_local_template)
+**Inherited By:** [COP_pool_manager_local_template](https://github.com/deadlykam/CodeOptPro_Godot/wiki/COP_pool_manager_local_template)
 
 # Description
 This pool object manager uses [physics_process_manager_local](https://github.com/deadlykam/CodeOptPro_Godot/wiki/physics_process_manager_local) or [process_manager_local](https://github.com/deadlykam/CodeOptPro_Godot/wiki/process_manager_local) update manager for updating per frame.
