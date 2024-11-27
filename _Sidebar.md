@@ -10,6 +10,8 @@
   - [normal_bar_values](https://github.com/deadlykam/CodeOptPro_Godot/wiki/normal_bar_values)
 - Debugs
   - [cop_debug](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_debug)
+- Maths
+  - [Vec](https://github.com/deadlykam/CodeOptPro_Godot/wiki/Vec)
 - Resources
   - Fixed Vars
     - [cop_fixed_bool_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_fixed_bool_var)
