@@ -5,6 +5,9 @@
 # Description
 *Vec* is a static class that helps with some simple [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html) and [Vector3](https://docs.godotengine.org/en/stable/classes/class_vector3.html) calculations and some performance friendly calculations. Since this is a static class you can call the methods directly.
 
+# Tutorial
+- [Tutorial Vector Performant Calculation](https://github.com/deadlykam/CodeOptPro_Godot/wiki/Tutorial-Vector-Performant-Calculation)
+
 # Methods
 | Return Type | Name |
 |:---|:---|
