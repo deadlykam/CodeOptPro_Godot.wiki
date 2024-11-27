@@ -16,7 +16,7 @@
 - Pools
   - [base_pool](https://github.com/deadlykam/CodeOptPro_Godot/wiki/base_pool)
   - [pool_global](https://github.com/deadlykam/CodeOptPro_Godot/wiki/pool_global)
-  - [pool_local TODO](https://github.com/deadlykam/CodeOptPro_Godot/wiki/pool_local)
+  - [pool_local](https://github.com/deadlykam/CodeOptPro_Godot/wiki/pool_local)
 - Resources
   - Fixed Vars
     - [cop_fixed_bool_var TODO](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_fixed_bool_var)
