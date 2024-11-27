@@ -57,7 +57,7 @@ This is the property that stores the reference to this pool object manager so th
 ### [COP_FixedBoolVar](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_fixed_bool_var) _is_enable_at_start
 This flag enables/disables the pool object manager when the scene starts. If true then the pool manager object will start working when the scene starts. If false then the pool manager object will NOT work when the scene starts.
 
-**Note:** You can also enable/disable the pool object manager during run time by calling the method [set_active() TODO]().
+**Note:** You can also enable/disable the pool object manager during run time by calling the method [set_active()](#void-set_active--bool-is_enable-).
 ***
 ### [Array](https://docs.godotengine.org/en/stable/classes/class_array.html)[[Node](https://docs.godotengine.org/en/stable/classes/class_node.html)] _p_objects
 These are the pool objects that will be shared and with other scripts. For an object to be considered as a pool object it MUST be child of [Node](https://docs.godotengine.org/en/stable/classes/class_node.html). This means [Node2D](https://docs.godotengine.org/en/stable/classes/class_node2d.html), [Node3D](https://docs.godotengine.org/en/stable/classes/class_node3d.html#class-node3d), Area3D(https://docs.godotengine.org/en/stable/classes/class_area3d.html) etc. can all be considered as pool object because they all are children of [Node](https://docs.godotengine.org/en/stable/classes/class_node.html).
@@ -71,16 +71,16 @@ This index is used for populating the [_p_objects](https://github.com/deadlykam/
 **Note:** The type for this property is NOT given. This is a mistake and will be fixed in future updates.
 ***
 ### [Array](https://docs.godotengine.org/en/stable/classes/class_array.html)[[Node](https://docs.godotengine.org/en/stable/classes/class_node.html)] _requests
-This property stores all the pooling requests from other scripts. The request is for sending other scripts a pool object. The pool object manager goes through all the requests till this array is empty. See the method [add_request() TODO]() for more details.
+This property stores all the pooling requests from other scripts. The request is for sending other scripts a pool object. The pool object manager goes through all the requests till this array is empty. See the method [add_request()](#void-add_requests--node-object-) for more details.
 ***
 ### [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) _object_cur
-This property stores a request from the [_requests](#arraynode-_requests) array which is later used for processing. By processing it means other logic will use this property to send back the requested pool object to the correct script object. See the method [_process_request() TODO]() for more details.
+This property stores a request from the [_requests](#arraynode-_requests) array which is later used for processing. By processing it means other logic will use this property to send back the requested pool object to the correct script object. See the method [_process_request()](#void-_process_request--node-object-) for more details.
 ***
 ### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) _pointer_pool_object = -1
-This is the index which points to the next available pool object. See the method [_get_pool_object() TODO]() for more details.
+This is the index which points to the next available pool object. See the method [_get_pool_object()](#object-_get_pool_object-) for more details.
 ***
 ### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) _is_active = false
-This flag is used to enable/disable the pool object manager. When the flag is true means the pool object manager is enabled. When the flag is false means the pool object manager is disabled. See the method [set_active() TODO]() for more details.
+This flag is used to enable/disable the pool object manager. When the flag is true means the pool object manager is enabled. When the flag is false means the pool object manager is disabled. See the method [set_active()](#void-set_active--bool-is_enable-) for more details.
 ***
 
 # Method Descriptions
