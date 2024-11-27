@@ -3,7 +3,7 @@
 Debugger to help print debugs.
 
 # Description
-This is a static class that helps with printing different type of debugs.
+This is a static class that helps with printing different type of debugs. Since this is a static class you can call the methods directly.
 
 # Tutorials
 - [Tutorial Debug](https://github.com/deadlykam/CodeOptPro_Godot/wiki/Tutorial-Debug)
@@ -23,12 +23,16 @@ This is a static class that helps with printing different type of debugs.
 # Method Descriptions
 ### void print_script ( [Object](https://docs.godotengine.org/en/stable/classes/class_object.html) object, [String](https://docs.godotengine.org/en/stable/classes/class_string.html) message )
 This method prints the log message and the script name.
+
+**Note:** If the object provided does NOT have a script or is NOT a script then the method will print an error.
 ***
 ### void print_node ( [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) object, [String](https://docs.godotengine.org/en/stable/classes/class_string.html) message )
 This method prints the log message and the node name.
 ***
 ### void print_resource ( [Resource](https://docs.godotengine.org/en/stable/classes/class_resource.html) object, [String](https://docs.godotengine.org/en/stable/classes/class_string.html) message )
 This method prints the log message and the resource name.
+
+**Note:** If the object provided is NOT a [Resource](https://docs.godotengine.org/en/stable/classes/class_resource.html) then the method will print an error.
 ***
 ### void print_object ( [Object](https://docs.godotengine.org/en/stable/classes/class_object.html) object, [String](https://docs.godotengine.org/en/stable/classes/class_string.html) message )
 This method prints the log message and the object name and ID
