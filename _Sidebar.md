@@ -24,6 +24,7 @@
     - [cop_fixed_vector2_var TODO](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_fixed_vector2_var)
     - [cop_fixed_vector3_var TODO](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_fixed_vector3_var)
   - Managers
+    - [cop_pool_manager_helper TODO](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_pool_manager_helper)
     - [cop_update_manager_global_helper](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_update_manager_global_helper)
   - Vars
     - [cop_vector2_var TODO](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_vector2_var)
