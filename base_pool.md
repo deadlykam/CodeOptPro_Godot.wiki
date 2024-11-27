@@ -19,22 +19,34 @@ The script is designed in a way that every new pooling object manager type will 
 # Properties
 | Type | Name | Default Value |
 |:---|:---|:---|
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+| [COP_PoolHelper](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_pool_manager_helper) | [_helper](#cop_poolhelper-_helper) |  |
+| [COP_FixedBoolVar](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_fixed_bool_var) | [_is_enable_at_start](#cop_fixedboolvar-_is_enable_at_start) |  |
+| [Array](https://docs.godotengine.org/en/stable/classes/class_array.html)[[Node](https://docs.godotengine.org/en/stable/classes/class_node.html)] | [_p_objects](#arraynode-_p_objects) |  |
+| [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) | [_pool_object_holder](#node-_pool_object_holder) |  |
+| Untype | [_p_index_object](#untype-_p_index_object) |  |
+| [Array](https://docs.godotengine.org/en/stable/classes/class_array.html)[[Node](https://docs.godotengine.org/en/stable/classes/class_node.html)] | [_requests](#arraynode-_requests) |  |
+| [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) | [_object_cur](#node-_object_cur) |  |
+| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [_pointer_pool_object](#int-_pointer_pool_object---1) | -1 |
+| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [_is_active](#bool-_is_active--false) | false |
 
 # Methods
 | Return Type | Name |
 |:---|:---|
-|  | []()() |
-|  | []()() |
-|  | []()() |
+| void | [_ready](#void-_ready-)() |
+| void | [update](#void-update--float-delta-)( [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) delta ) |
+| void | [set_active](#void-set_active--bool-is_enable-)( [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) is_enable ) |
+| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [is_active](#bool-is_active-)() |
+| void | [auto_setup](#void-auto_setup-)() |
+| void | [add_requests](#void-add_requests--node-object-)( [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) object ) |
+| void | [_p_setup_object_pool](#void-_p_setup_object_pool-)() |
+| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [_p_is_pool_object](#bool-_p_is_pool_object--node-object-)( [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) object ) |
+| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [_p_is_pool_object_available](#bool-_p_is_pool_object_available--node-object-)( [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) object ) |
+| [Object](https://docs.godotengine.org/en/stable/classes/class_object.html#class-object) | [_get_pool_object](#object-_get_pool_object-)() |
+| void | [_process_request](#void-_process_request--node-object-)( [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) object ) |
+| void | [_add_self_to_manager](#void-_add_self_to_manager-)() |
+| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [_is_update_object](#bool-_is_update_object-)() |
+| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [_is_auto_setup_object](#bool-_is_auto_setup_object-)() |
+| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [_is_pool_manager](#bool-_is_pool_manager-)() |
 
 # Property Descriptions
 ### [COP_PoolHelper](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_pool_manager_helper) _helper
