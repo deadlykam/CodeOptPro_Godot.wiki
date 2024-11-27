@@ -90,5 +90,42 @@ This method checks if the pool object manager is active or NOT. It is checked by
 This method does the auto setup which is done by the [Automation logic](https://github.com/deadlykam/CodeOptPro_Godot/wiki/Tutorial-Update-Manager#auto-setup). In the pool object manager the auto setup will make the [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) holding the script *base_pool* into [_pool_object_holder](#node-_pool_object_holder). Then it will try to find all the pool objects in that [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) and then add them to the [_p_objects](#arraynode-_p_objects) array if any pool object exists.
 ***
 ### void add_requests ( [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) object )
+This method adds a pool object request. Scripts that wants to get a pool object must call this method. The requesting object must be a child of [Node](https://docs.godotengine.org/en/stable/classes/class_node.html). The *obejct* parameter must be the script requesting for the pool object.
 ***
-TODO: Give all the methods
+### void _p_setup_object_pool ()
+This method sets up the pool objects which is it populates the array [_p_objects](#arraynode-_p_objects) with pool objects.
+***
+### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) _p_is_pool_object ( [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) object )
+This method checks if the object is pool object. This method can be overridden by child scripts to give different logic to check if the object is pool object.
+
+**Note:** This method always returns true for *base_pool* script.
+***
+### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) _p_is_pool_object_available ( [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) object )
+This method checks if the pool object is available to be shared. True means available to be shared. False means NOT available to be shared. If NOT available to be shared then the pool object manager will skip this pool object and will come back later to check if the object is available or NOT. This method can be overridden by child scripts to give different logic to check if the pool object is available or NOT.
+
+**Note:** This method always returns true for *base_pool* script.
+***
+### [Object](https://docs.godotengine.org/en/stable/classes/class_object.html#class-object) _get_pool_object ()
+This method gets the available pool object. Everytime this method is called the pointer [_pointer_pool_object](https://github.com/deadlykam/CodeOptPro_Godot/wiki/base_pool/_edit#int-_pointer_pool_object---1) will point to the next pool object to return.
+***
+### void _process_request ( [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) object )
+This method process' the request. It will send the first available pool object to the script that requested it first. If a pool object is NOT available then the pool object manager will keep waiting for a pool object to be available for the current request. Basically it uses [FIFO](https://en.wikipedia.org/wiki/FIFO_(computing_and_electronics)#:~:text=In%20computing%20and%20in%20systems,the%20queue%2C%20is%20processed%20first.) process.
+***
+### void _add_self_to_manager ()
+This method adds the pool object manager to the update manager.
+
+**Note:** This method is a stub method and needs to be overridden by the child script if this method is needed by the child script.
+***
+### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) _is_update_object ()
+This method checks if the pool object manager is an update object, which it is, and always returns true. This is needed by the [Automation logic](https://github.com/deadlykam/CodeOptPro_Godot/wiki/Tutorial-Update-Manager#auto-setup) to use duck typing to check if the object is an update object.
+
+**Note:** This method should NOT be overridden or changed because it is used by the [Automation logic](https://github.com/deadlykam/CodeOptPro_Godot/wiki/Tutorial-Update-Manager#auto-setup) to check if the object is an update object.
+***
+### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) _is_auto_setup_object ()
+This method checks if the pool object manager is an [auto setup object](https://github.com/deadlykam/CodeOptPro_Godot/wiki/Tutorial-Update-Manager#auto-setup-objects), which it is, and always returns true. This is needed by the [Automation logic](https://github.com/deadlykam/CodeOptPro_Godot/wiki/Tutorial-Update-Manager#auto-setup) to use duck typing to check if the object is an [auto setup object](https://github.com/deadlykam/CodeOptPro_Godot/wiki/Tutorial-Update-Manager#auto-setup-objects).
+
+**Note:** This method should NOT be overridden or changed because it is used by the [Automation logic](https://github.com/deadlykam/CodeOptPro_Godot/wiki/Tutorial-Update-Manager#auto-setup) to check if the object is an [auto setup object](https://github.com/deadlykam/CodeOptPro_Godot/wiki/Tutorial-Update-Manager#auto-setup-objects).
+***
+### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) _is_pool_manager ()
+This method checks if the object is a pool object manager, which it is, and always returns true. This method is needed for duck typing check and should NOT be overridden or changed.
+***
