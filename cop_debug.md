@@ -11,24 +11,37 @@ This is a static class that helps with printing different type of debugs.
 # Methods
 | Return Type | Name |
 |:---|:---|
-|  | []()() |
-|  | []()() |
-|  | []()() |
-|  | []()() |
-|  | []()() |
-|  | []()() |
-|  | []()() |
-|  | []()() |
+| void | [print_script](#void-print_script--object-object-string-message-)( [Object](https://docs.godotengine.org/en/stable/classes/class_object.html) object, [String](https://docs.godotengine.org/en/stable/classes/class_string.html) message ) |
+| void | [print_node](#void-print_node--node-object-string-message-)( [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) object, [String](https://docs.godotengine.org/en/stable/classes/class_string.html) message ) |
+| void | [print_resource](#void-print_resource--resource-object-string-message-)( [Resource](https://docs.godotengine.org/en/stable/classes/class_resource.html) object, [String](https://docs.godotengine.org/en/stable/classes/class_string.html) message ) |
+| void | [print_object](#void-print_object--object-object-string-message-)( [Object](https://docs.godotengine.org/en/stable/classes/class_object.html) object, [String](https://docs.godotengine.org/en/stable/classes/class_string.html) message ) |
+| [String](https://docs.godotengine.org/en/stable/classes/class_string.html) | [get_script_log](#string-get_script_log--object-object-string-message-)( [Object](https://docs.godotengine.org/en/stable/classes/class_object.html) object, [String](https://docs.godotengine.org/en/stable/classes/class_string.html) message ) |
+| [String](https://docs.godotengine.org/en/stable/classes/class_string.html) | [get_node_log](#string-get_resource_log--resource-string-message-)( [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) object, [String](https://docs.godotengine.org/en/stable/classes/class_string.html) message ) |
+| [String](https://docs.godotengine.org/en/stable/classes/class_string.html) | [get_resource_log](#string-get_resource_log--resource-object-string-message-)( [Resource](https://docs.godotengine.org/en/stable/classes/class_resource.html) object, [String](https://docs.godotengine.org/en/stable/classes/class_string.html) message ) |
+| [String](https://docs.godotengine.org/en/stable/classes/class_string.html) | [get_object_log](#string-get_object_log--object-object-string-message-)( [Object](https://docs.godotengine.org/en/stable/classes/class_object.html) object, [String](https://docs.godotengine.org/en/stable/classes/class_string.html) message ) |
 
 # Method Descriptions
 ### void print_script ( [Object](https://docs.godotengine.org/en/stable/classes/class_object.html) object, [String](https://docs.godotengine.org/en/stable/classes/class_string.html) message )
-This method prints the log message and the object name.
+This method prints the log message and the script name.
 ***
 ### void print_node ( [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) object, [String](https://docs.godotengine.org/en/stable/classes/class_string.html) message )
 This method prints the log message and the node name.
 ***
-### void print_resource ( [Resource](https://docs.godotengine.org/en/stable/classes/class_resource.html), [String](https://docs.godotengine.org/en/stable/classes/class_string.html) message )
+### void print_resource ( [Resource](https://docs.godotengine.org/en/stable/classes/class_resource.html) object, [String](https://docs.godotengine.org/en/stable/classes/class_string.html) message )
 This method prints the log message and the resource name.
 ***
-
-TODO: Continue to add the rest of the methods.
+### void print_object ( [Object](https://docs.godotengine.org/en/stable/classes/class_object.html) object, [String](https://docs.godotengine.org/en/stable/classes/class_string.html) message )
+This method prints the log message and the object name and ID
+***
+### [String](https://docs.godotengine.org/en/stable/classes/class_string.html) get_script_log ( [Object](https://docs.godotengine.org/en/stable/classes/class_object.html) object, [String](https://docs.godotengine.org/en/stable/classes/class_string.html) message )
+This method returns the script log.
+***
+### [String](https://docs.godotengine.org/en/stable/classes/class_string.html) get_node_log ( [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) object, [String](https://docs.godotengine.org/en/stable/classes/class_string.html) message )
+This method returns the Node log.
+***
+### [String](https://docs.godotengine.org/en/stable/classes/class_string.html) get_resource_log ( [Resource](https://docs.godotengine.org/en/stable/classes/class_resource.html) object, [String](https://docs.godotengine.org/en/stable/classes/class_string.html) message )
+This method returns the resource log.
+***
+### [String](https://docs.godotengine.org/en/stable/classes/class_string.html) get_object_log ( [Object](https://docs.godotengine.org/en/stable/classes/class_object.html) object, [String](https://docs.godotengine.org/en/stable/classes/class_string.html) message )
+This method returns the object log.
+***
