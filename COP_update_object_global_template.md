@@ -3,7 +3,7 @@
 [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) template script for creating new scripts containing all the global update object's methods and properties.
 
 # Description
-*COP_update_object_global_template* is a [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) template script. You can use this template script to create new scripts/objects that will act as a global update objects. You can also add these methods and properties to your script to make your script into an update object. It is the methods and properties that makes a script to an update object. Global update object means that the update manager property is referenced by selecting the resource [cop_update_manager_global_helper](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_update_manager_global_helper).
+*COP_update_object_global_template* is a [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) template script. You can use this template script to create new scripts/objects that will act as global update objects. You can also add these methods and properties to your script to make your script into an update object. It is the methods and properties that makes a script to an update object. Global update object means that the update manager property is referenced by selecting the resource [cop_update_manager_global_helper](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_update_manager_global_helper).
 
 # Tutorial
 - [Tutorial Update Manager - Creating And Adding Update Object](https://github.com/deadlykam/CodeOptPro_Godot/wiki/Tutorial-Update-Manager#creating-and-adding-update-object)
