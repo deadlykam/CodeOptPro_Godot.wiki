@@ -20,3 +20,6 @@ This is the resource reference to the update manager.
 ***
 
 # Method Descriptions
+### void _add_self_to_manager ()
+This method adds the pool object manager to the update manager.
+***
