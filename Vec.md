@@ -8,38 +8,38 @@ Vector3 and Vector2 simple performant calculations.
 # Methods
 | Return Type | Name |
 |:---|:---|
-|  | []()() |
-|  | []()() |
-|  | []()() |
-|  | []()() |
-|  | []()() |
-|  | []()() |
-|  | []()() |
-|  | []()() |
-|  | []()() |
-|  | []()() |
-|  | []()() |
-|  | []()() |
-|  | []()() |
-|  | []()() |
-|  | []()() |
-|  | []()() |
-|  | []()() |
-|  | []()() |
-|  | []()() |
-|  | []()() |
-|  | []()() |
-|  | []()() |
-|  | []()() |
-|  | []()() |
-|  | []()() |
-|  | []()() |
-|  | []()() |
-|  | []()() |
-|  | []()() |
-|  | []()() |
-|  | []()() |
-|  | []()() |
+| [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | [distance_vec3](#float-distance_vec3--vector3-value1-vector3-value2-)( [Vector3](https://docs.godotengine.org/en/stable/classes/class_vector3.html) value1, [Vector3](https://docs.godotengine.org/en/stable/classes/class_vector3.html) value2 ) |
+| [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | [distance_fixed_vec3_var](#float-distance_fixed_vec3_var--cop_fixedvector3var-value1-cop_fixedvector3var-value2-)( [COP_FixedVector3Var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_fixed_vector3_var) value1, [COP_FixedVector3Var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_fixed_vector3_var) value2 ) |
+| [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | [distance_vec3_var](#float-distance_vec3_var--cop_vector3var-value1-cop_vector3var-value2-)( [COP_Vector3Var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_vector3_var) value1, [COP_Vector3Var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_vector3_var) value2 ) |
+| [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | [distance_vec2](#float-distance_vec2--vector2-value1-vector2-value2-)( [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html) value1, [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html) value2 ) |
+| [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | [distance_fixed_vec2_var](#float-distance_fixed_vec2_var--cop_fixedvector2var-value1-cop_fixedvector2var-value2-)( [COP_FixedVector2Var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_fixed_vector2_var) value1, [COP_FixedVector2Var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_fixed_vector2_var) value2 ) |
+| [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | [distance_vec2_var](#float-distance_vec2_var--cop_vector2var-value1-cop_vector2var-value2-)( [COP_Vector2Var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_vector2_var) value1, [COP_Vector2Var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_vector2_var) value2 ) |
+| [Vector3](https://docs.godotengine.org/en/stable/classes/class_vector3.html) | [subtract_vec3](#vector3-subtract_vec3--vector3-value1-vector3-value2-)([Vector3](https://docs.godotengine.org/en/stable/classes/class_vector3.html) value1, [Vector3](https://docs.godotengine.org/en/stable/classes/class_vector3.html) value2) |
+| [Vector3](https://docs.godotengine.org/en/stable/classes/class_vector3.html) | [subtract_fixed_vec3_var](#vector3-subtract_fixed_vec3_var--cop_fixedvector3var-value1-cop_fixedvector3var-value2-)( [COP_FixedVector3Var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_fixed_vector3_var) value1, [COP_FixedVector3Var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_fixed_vector3_var) value2 ) |
+| [Vector3](https://docs.godotengine.org/en/stable/classes/class_vector3.html) | [subtract_vec3_var](#vector3-subtract_vec3_var--cop_vector3var-value1-cop_vector3var-value2-)([COP_Vector3Var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_vector3_var) value1, [COP_Vector3Var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_vector3_var) value2) |
+| [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html) | [subtract_vec2](#vector2-subtract_vec2--vector2-value1-vector2-value2-)([Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html) value1, [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html) value2) |
+| [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html) | [subtract_fixed_vec2_var](#vector2-subtract_fixed_vec2_var--cop_fixedvector2var-value1-cop_fixedvector2var-value2-)([COP_FixedVector2Var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_fixed_vector2_var) value1, [COP_FixedVector2Var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_fixed_vector2_var) value2) |
+| [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html) | [subtract_vec2_var](#vector2-subtract_vec2_var--cop_vector2var-value1-cop_vector2var-value2-)([COP_Vector2Var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_vector2_var) value1, [COP_Vector2Var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_vector2_var) value2) |
+| [Vector3](https://docs.godotengine.org/en/stable/classes/class_vector3.html) | [add_vec3](#vector3-add_vec3--vector3-value1-vector3-value2-)([Vector3](https://docs.godotengine.org/en/stable/classes/class_vector3.html) value1, [Vector3](https://docs.godotengine.org/en/stable/classes/class_vector3.html) value2) |
+| [Vector3](https://docs.godotengine.org/en/stable/classes/class_vector3.html) | [add_fixed_vec3_var](#vector3-add_fixed_vec3_var--cop_fixedvector3var-value1-cop_fixedvector3var-value2-)([COP_FixedVector3Var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_fixed_vector3_var) value1, [COP_FixedVector3Var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_fixed_vector3_var) value2) |
+| [Vector3](https://docs.godotengine.org/en/stable/classes/class_vector3.html) | [add_vec3_var](#vector3-add_vec3_var--cop_vector3var-value1-cop_vector3var-value2-)( [COP_Vector3Var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_vector3_var) value1, [COP_Vector3Var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_vector3_var) value2 ) |
+| [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html) | [add_vec2](#vector2-add_vec2--vector2-value1-vector2-value2-)( [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html) value1, [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html) value2 ) |
+| [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html) | [add_fixed_vec2_var](#vector2-add_fixed_vec2_var--cop_fixedvector2var-value1-cop_fixedvector2var-value2-)([COP_FixedVector2Var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_fixed_vector2_var) value1, [COP_FixedVector2Var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_fixed_vector2_var) value2) |
+| [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html) | [add_vec2_var](#vector2-add_vec2_var--cop_vector2var-value1-cop_vector2var-value2-)( [COP_Vector2Var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_vector2_var) value1, [COP_Vector2Var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_vector2_var) value2 ) |
+| [Vector3](https://docs.godotengine.org/en/stable/classes/class_vector3.html) | [divide_vec3](#vector3-divide_vec3--vector3-vector-float-value-)( [Vector3](https://docs.godotengine.org/en/stable/classes/class_vector3.html) vector, [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) value ) |
+| [Vector3](https://docs.godotengine.org/en/stable/classes/class_vector3.html) | [divide_fixed_vec3_var](#vector3-divide_fixed_vec3_var--cop_fixedvector3var-vector-float-value-)( [COP_FixedVector3Var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_fixed_vector3_var) vector, [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) value ) |
+| [Vector3](https://docs.godotengine.org/en/stable/classes/class_vector3.html) | [divide_vec3_var](#vector3-divide_vec3_var--cop_vector3var-vector-float-value-)([COP_Vector3Var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_vector3_var) vector, [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) value) |
+| [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html) | [divide_vec2](#vector2-divide_vec2--vector2-vector-float-value-)( [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html) vector, [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) value ) |
+| [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html) | [divide_fixed_vec2_var](#vector2-divide_fixed_vec2_var--cop_fixedvector2var-vector-float-value-)([COP_FixedVector2Var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_fixed_vector2_var) vector, [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) value) |
+| [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html) | [divide_vec2_var](#vector2-divide_vec2_var--cop_vector2var-vector-float-value-)( [COP_Vector2Var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_vector2_var) vector, [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) value ) |
+| [Vector3](https://docs.godotengine.org/en/stable/classes/class_vector3.html) | [multiply_vec3](#vector3-multiply_vec3--vector3-vector-float-value-)( [Vector3](https://docs.godotengine.org/en/stable/classes/class_vector3.html) vector, [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) value ) |
+| [Vector3](https://docs.godotengine.org/en/stable/classes/class_vector3.html) | [multiply_fixed_vec3_var](#vector3-multiply_fixed_vec3_var--cop_fixedvector3var-vector-float-value-)( [COP_FixedVector3Var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_fixed_vector3_var) vector, [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) value ) |
+| [Vector3](https://docs.godotengine.org/en/stable/classes/class_vector3.html) | [multiply_vec3_var](#vector3-multiply_vec3_var--cop_vector3var-vector-float-value-)( [COP_Vector3Var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_vector3_var) vector, [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) value ) |
+| [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html) | [multiply_vec2](#vector2-multiply_vec2--vector2-vector-float-value-)( [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html) vector, [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) value ) |
+| [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html) | [multiply_fixed_vec2_var](#vector2-multiply_fixed_vec2_var--cop_fixedvector2var-vector-float-value-)([COP_FixedVector2Var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_fixed_vector2_var) vector, [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) value) |
+| [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html) | [multiply_vec2_var](#vector2-multiply_vec2_var--cop_vector2var-vector-float-value-)( [COP_Vector2Var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_vector2_var) vector, [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) value ) |
+| [Vector3](https://docs.godotengine.org/en/stable/classes/class_vector3.html) | [set_vec3_f](#vector3-set_vec3_f-vector3-vector-float-x-float-y-float-z-)([Vector3](https://docs.godotengine.org/en/stable/classes/class_vector3.html) vector, [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) x, [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) y, [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) z) |
+| [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html) | [set_vec2_f](#vector2-set_vec2_f-vector2-vector-float-x-float-y-float-z-)([Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html) vector, [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) x, [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) y, [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) z) |
 
 # Method Descriptions
 ### [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) distance_vec3 ( [Vector3](https://docs.godotengine.org/en/stable/classes/class_vector3.html) value1, [Vector3](https://docs.godotengine.org/en/stable/classes/class_vector3.html) value2 )
@@ -132,9 +132,9 @@ This method multiplies the [COP_FixedVector2Var](https://github.com/deadlykam/Co
 ### [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html) multiply_vec2_var ( [COP_Vector2Var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_vector2_var) vector, [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) value )
 This method multiplies the [COP_Vector2Var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_vector2_var) with the given [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) *value* and returns [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html).
 ***
-### [Vector3](https://docs.godotengine.org/en/stable/classes/class_vector3.html) set_vec3_f ([Vector3](https://docs.godotengine.org/en/stable/classes/class_vector3.html) vector, [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) x, [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) y, [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) z)
+### [Vector3](https://docs.godotengine.org/en/stable/classes/class_vector3.html) set_vec3_f ( [Vector3](https://docs.godotengine.org/en/stable/classes/class_vector3.html) vector, [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) x, [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) y, [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) z )
 This method sets the [Vector3](https://docs.godotengine.org/en/stable/classes/class_vector3.html) values with the given [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) values and then returns a [Vector3](https://docs.godotengine.org/en/stable/classes/class_vector3.html).
 ***
-### [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html) set_vec2_f( [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html) vector, [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) x, [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) y, [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) z )
+### [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html) set_vec2_f ( [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html) vector, [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) x, [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) y, [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) z )
 This method sets the [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html) values with the given [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) values and then returns a [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html).
 ***
