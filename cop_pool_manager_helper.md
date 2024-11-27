@@ -11,10 +11,14 @@ This class stores and shares the reference to a [base_pool](https://github.com/d
 # Properties
 | Type | Name | Default Value |
 |:---|:---|:---|
+| [COP_Pool](https://github.com/deadlykam/CodeOptPro_Godot/wiki/base_pool) | [_manager](#cop_pool-_manager) |  |
 
 # Methods
 | Return Type | Name |
 |:---|:---|
+| void | [set_manager](#void-set_manager--cop_pool-manager-)( [COP_Pool](https://github.com/deadlykam/CodeOptPro_Godot/wiki/base_pool) manager ) |
+| [COP_Pool](https://github.com/deadlykam/CodeOptPro_Godot/wiki/base_pool) | [get_manager](#cop_pool-get_manager-)() |
+| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [has_manager](#bool-has_manager-)() |
 
 # Property Descriptions
 ### [COP_Pool](https://github.com/deadlykam/CodeOptPro_Godot/wiki/base_pool) _manager
