@@ -11,6 +11,11 @@
 - Debugs
   - [cop_debug](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_debug)
 - Resources
+  - Fixed Vars
+    - [cop_fixed_bool_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_fixed_bool_var)
+    - [cop_fixed_float_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_fixed_float_var)
+    - [cop_fixed_vector2_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_fixed_vector2_var)
+    - [cop_fixed_vector3_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_fixed_vector3_var)
   - Managers
     - [cop_update_manager_global_helper](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_update_manager_global_helper)
 - Script Templates
