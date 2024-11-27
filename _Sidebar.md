@@ -15,7 +15,7 @@
   - [Vec](https://github.com/deadlykam/CodeOptPro_Godot/wiki/Vec)
 - Pools
   - [base_pool](https://github.com/deadlykam/CodeOptPro_Godot/wiki/base_pool)
-  - [pool_global TODO](https://github.com/deadlykam/CodeOptPro_Godot/wiki/pool_global)
+  - [pool_global](https://github.com/deadlykam/CodeOptPro_Godot/wiki/pool_global)
   - [pool_local TODO](https://github.com/deadlykam/CodeOptPro_Godot/wiki/pool_local)
 - Resources
   - Fixed Vars
