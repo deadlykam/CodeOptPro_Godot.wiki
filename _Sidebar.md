@@ -8,6 +8,8 @@
   - [base_bar](https://github.com/deadlykam/CodeOptPro_Godot/wiki/base_bar)
   - [normal_bar](https://github.com/deadlykam/CodeOptPro_Godot/wiki/normal_bar)
   - [normal_bar_values](https://github.com/deadlykam/CodeOptPro_Godot/wiki/normal_bar_values)
+- Debugs
+  - [cop_debug](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_debug)
 - Resources
   - Managers
     - [cop_update_manager_global_helper](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_update_manager_global_helper)
