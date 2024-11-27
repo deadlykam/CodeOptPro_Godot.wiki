@@ -19,15 +19,15 @@
   - [pool_local TODO](https://github.com/deadlykam/CodeOptPro_Godot/wiki/pool_local)
 - Resources
   - Fixed Vars
-    - [cop_fixed_bool_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_fixed_bool_var)
-    - [cop_fixed_float_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_fixed_float_var)
-    - [cop_fixed_vector2_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_fixed_vector2_var)
-    - [cop_fixed_vector3_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_fixed_vector3_var)
+    - [cop_fixed_bool_var TODO](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_fixed_bool_var)
+    - [cop_fixed_float_var TODO](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_fixed_float_var)
+    - [cop_fixed_vector2_var TODO](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_fixed_vector2_var)
+    - [cop_fixed_vector3_var TODO](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_fixed_vector3_var)
   - Managers
     - [cop_update_manager_global_helper](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_update_manager_global_helper)
   - Vars
-    - [cop_vector2_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_vector2_var)
-    - [cop_vector3_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_vector3_var)
+    - [cop_vector2_var TODO](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_vector2_var)
+    - [cop_vector3_var TODO](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_vector3_var)
 - Script Templates
   - Node
     - [COP_auto_setup_object_template](https://github.com/deadlykam/CodeOptPro_Godot/wiki/COP_auto_setup_object_template)
