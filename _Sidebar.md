@@ -38,6 +38,10 @@
     - [COP_pool_receiver_object_template](https://github.com/deadlykam/CodeOptPro_Godot/wiki/COP_pool_receiver_object_template)
     - [COP_update_object_global_template](https://github.com/deadlykam/CodeOptPro_Godot/wiki/COP_update_object_global_template)
     - [COP_update_object_local_template](https://github.com/deadlykam/CodeOptPro_Godot/wiki/COP_update_object_local_template)
+- Timers
+  - [TODO base_timer](https://github.com/deadlykam/CodeOptPro_Godot/wiki/base_timer)
+  - [TODO timer_countdown](https://github.com/deadlykam/CodeOptPro_Godot/wiki/timer_countdown)
+  - [TODO timer_countdown_time](https://github.com/deadlykam/CodeOptPro_Godot/wiki/timer_countdown_time)
 - Updates
   - [base_update_manager](https://github.com/deadlykam/CodeOptPro_Godot/wiki/base_update_manager)
   - [physics_process_manager_global](https://github.com/deadlykam/CodeOptPro_Godot/wiki/physics_process_manager_global)
