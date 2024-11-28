@@ -17,6 +17,14 @@ The script is designed in a way that every new timer object type will need to ex
 # Methods
 | Return Type | Name |
 |:---|:---|
+| void | [set_time](#void-set_time--float-time_seconds-)( [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) time_seconds ) |
+| void | [update_timer](#void-update_timer--float-delta-)( [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) delta ) |
+| void | [reset_timer](#void-reset_timer-)() |
+| void | [stop_timer](#void-stop_timer-)() |
+| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [is_timer_done](#bool-is_timer_done-)() |
+| [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | [get_time_seconds](#float-get_time_seconds-)() |
+| [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | [get_current_time_seconds](#float-get_current_time_seconds-)() |
+| [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) | [normalized](#float-normalized-)() |
 
 # Method Descriptions
 ### void set_time ( [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) time_seconds )
