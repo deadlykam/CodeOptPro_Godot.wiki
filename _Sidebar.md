@@ -31,6 +31,15 @@
     - [cop_pool_manager_helper](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_pool_manager_helper)
     - [cop_update_manager_global_helper](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_update_manager_global_helper)
   - Vars
+    - [TODO cop_bool_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_bool_var)
+    - [TODO cop_camera2D_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_camera2D_var)
+    - [TODO cop_camera3D_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_camera3D_var)
+    - [TODO cop_float_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_float_var)
+    - [TODO cop_int_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_int_var)
+    - [TODO cop_node2D_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_node2D_var)
+    - [TODO cop_node3D_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_node3D_var)
+    - [TODO cop_node_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_node_var)
+    - [TODO cop_string_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_string_var)
     - [TODO cop_vector2_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_vector2_var)
     - [TODO cop_vector3_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_vector3_var)
 - Script Templates
