@@ -12,13 +12,13 @@
 # Properties
 | Type | Name | Default Value |
 |:---|:---|:---|
-|  | []() |  |
+| [COP_PoolHelper](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_pool_manager_helper) | [pool_manager](#cop_poolhelper-pool_manager) |  |
 
 # Methods
 | Return Type | Name |
 |:---|:---|
-|  | []() |
-|  | []() |
+| void | [_receive_pool_object](#void-_receive_pool_object--node-object-)( [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) object ) |
+| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [_is_pool_receiver](#bool-_is_pool_receiver-)() |
 
 # Property Descriptions
 ### [COP_PoolHelper](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_pool_manager_helper) pool_manager
