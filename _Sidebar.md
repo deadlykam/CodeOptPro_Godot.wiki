@@ -32,7 +32,7 @@
 - Script Templates
   - Node
     - [COP_auto_setup_object_template](https://github.com/deadlykam/CodeOptPro_Godot/wiki/COP_auto_setup_object_template)
-    - [COP_pool_manager_global_template TODO](https://github.com/deadlykam/CodeOptPro_Godot/wiki/COP_pool_manager_global_template)
+    - [COP_pool_manager_global_template](https://github.com/deadlykam/CodeOptPro_Godot/wiki/COP_pool_manager_global_template)
     - [COP_pool_manager_local_template TODO](https://github.com/deadlykam/CodeOptPro_Godot/wiki/COP_pool_manager_local_template)
     - [COP_pool_receiver_object_template TODO](https://github.com/deadlykam/CodeOptPro_Godot/wiki/COP_pool_receiver_object_template)
     - [COP_update_object_global_template](https://github.com/deadlykam/CodeOptPro_Godot/wiki/COP_update_object_global_template)
