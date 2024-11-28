@@ -1,6 +1,6 @@
 ### **TUTORIALS**
 - [Tutorial Debug](https://github.com/deadlykam/CodeOptPro_Godot/wiki/Tutorial-Debug)
-- [TODO Tutorial Instantiate Object](https://github.com/deadlykam/CodeOptPro_Godot/wiki/Tutorial-Instantiate-Object)
+- [Tutorial Instantiate Object](https://github.com/deadlykam/CodeOptPro_Godot/wiki/Tutorial-Instantiate-Object)
 - [Tutorial Pool](https://github.com/deadlykam/CodeOptPro_Godot/wiki/Tutorial-Pool)
 - [Tutorial Timer](https://github.com/deadlykam/CodeOptPro_Godot/wiki/Tutorial-Timer)
 - [Tutorial Update Manager](https://github.com/deadlykam/CodeOptPro_Godot/wiki/Tutorial-Update-Manager)
