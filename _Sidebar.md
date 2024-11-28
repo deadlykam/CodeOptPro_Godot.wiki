@@ -2,7 +2,7 @@
 - [Tutorial Debug](https://github.com/deadlykam/CodeOptPro_Godot/wiki/Tutorial-Debug)
 - [TODO Tutorial Pool](https://github.com/deadlykam/CodeOptPro_Godot/wiki/Tutorial-Pool)
 - [Tutorial Update Manager](https://github.com/deadlykam/CodeOptPro_Godot/wiki/Tutorial-Update-Manager)
-- [Tutorial Variable Creator TODO](https://github.com/deadlykam/CodeOptPro_Godot/wiki/Tutorial-Variable-Creator)
+- [TODO Tutorial Variable Creator](https://github.com/deadlykam/CodeOptPro_Godot/wiki/Tutorial-Variable-Creator)
 
 ### **CLASS REFERENCE**
 - Bars
