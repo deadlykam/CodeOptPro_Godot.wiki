@@ -33,7 +33,7 @@ This method sets/overrides the timer's time.
 **Note:** The method needs to be overridden by child scripts as this is a stub method in the base script.
 ***
 ### void update_timer ( [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) delta )
-This method updates the timer. For timer countdown or countup logic must be given here.
+This method updates the timer. For timer countdown or countup logic must be given here. This method MUST be called from other scripts for the countdown to work.
 
 **Note:** The method needs to be overridden by child scripts as this is a stub method in the base script.
 ***
