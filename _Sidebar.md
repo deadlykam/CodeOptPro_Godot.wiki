@@ -42,7 +42,7 @@
 - Timers
   - [base_timer](https://github.com/deadlykam/CodeOptPro_Godot/wiki/base_timer)
   - [timer_countdown](https://github.com/deadlykam/CodeOptPro_Godot/wiki/timer_countdown)
-  - [TODO timer_countdown_time](https://github.com/deadlykam/CodeOptPro_Godot/wiki/timer_countdown_time)
+  - [timer_countdown_time](https://github.com/deadlykam/CodeOptPro_Godot/wiki/timer_countdown_time)
 - Updates
   - [base_update_manager](https://github.com/deadlykam/CodeOptPro_Godot/wiki/base_update_manager)
   - [physics_process_manager_global](https://github.com/deadlykam/CodeOptPro_Godot/wiki/physics_process_manager_global)
