@@ -9,12 +9,12 @@
 # Properties
 | Type | Name | Default Value |
 |:---|:---|:---|
-|  | []() |  |
+| [COP_FixedFloatVar](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_fixed_float_var) | [_time_seconds](#cop_fixedfloatvar-_time_seconds) |  |
 
 # Methods
 | Return Type | Name |
 |:---|:---|
-|  | []()() |
+| void | [_ready](#void-_ready-)() |
 
 # Property Descriptions
 ### [COP_FixedFloatVar](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_fixed_float_var) _time_seconds
