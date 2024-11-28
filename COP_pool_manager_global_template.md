@@ -11,11 +11,10 @@
 # Methods
 | Return Type | Name |
 |:---|:---|
-|  | []()() |
-|  | []()() |
-|  | []()() |
-|  | []()() |
-TODO: Link the methods
+| void | [update](#void-update--float-delta-)( [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) delta ) |
+| void | [_p_setup_object_pool](#void-_p_setup_object_pool-)() |
+| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [_p_is_pool_object](#bool-_p_is_pool_object--node-object-)( [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) object ) |
+| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [_p_is_pool_object_available](#bool-_p_is_pool_object_available--node-object-)( [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) object ) |
 
 # Method Descriptions
 ### void update ( [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float) delta )
