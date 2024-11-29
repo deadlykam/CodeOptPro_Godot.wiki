@@ -13,12 +13,12 @@ The purpose of *_Fixed* post-fix scripts are that they will only share values an
 # Properties
 | Type | Name | Default Value |
 |:---|:---|:---|
-|  | []() |  |
+| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [_value](#bool-_value) |  |
 
 # Methods
 | Return Type | Name |
 |:---|:---|
-|  | []()() |
+| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [get_value](#bool-get_value-)() |
 
 # Property Descriptions
 ### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) _value
