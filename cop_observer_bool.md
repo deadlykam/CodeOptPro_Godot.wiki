@@ -46,5 +46,5 @@ This method sets the [_value](#bool-_value) without emitting to the obserers.
 This method sets the [_value](#bool-_value) and emits it to the observers.
 ***
 ### void disconnect_all ()
-This method removes/disconnects all the connected callable objects from the [Signal](https://docs.godotengine.org/en/stable/classes/class_signal.html) [value_changed](#value_changed--bool-value).
+This method removes/disconnects all the connected callable objects from the [Signal](https://docs.godotengine.org/en/stable/classes/class_signal.html) [value_changed](#value_changed--bool-value-).
 ***
