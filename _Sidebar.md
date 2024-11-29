@@ -35,7 +35,7 @@
     - [cop_camera2D_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_camera2D_var)
     - [cop_camera3D_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_camera3D_var)
     - [cop_float_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_float_var)
-    - [TODO cop_int_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_int_var)
+    - [cop_int_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_int_var)
     - [TODO cop_node2D_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_node2D_var)
     - [TODO cop_node3D_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_node3D_var)
     - [TODO cop_node_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_node_var)
