@@ -29,7 +29,7 @@ The stored value that will be shared through the method [get_value()](#bool-get_
 
 # Method Descriptions
 ### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) get_value ()
-This method returns the stored [value](#bool-_value).
+This method returns the stored [_value](#bool-_value).
 
 **Note:** To get the stored value you MUST call this method. Do NOT call the [_value](#bool-_value) directly as that may give unwanted results.
 ***
