@@ -17,7 +17,7 @@
 | Return Type | Name |
 |:---|:---|
 | [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [get_value](#bool-get_value-)() |
-| void | [set_value](#void-set_value--bool-value-)() |
+| void | [set_value](#void-set_value--bool-value-)( [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) value ) |
 
 # Property Descriptions
 ### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) _value
