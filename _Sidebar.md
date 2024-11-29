@@ -32,7 +32,7 @@
     - [cop_update_manager_global_helper](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_update_manager_global_helper)
   - Vars
     - [cop_bool_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_bool_var)
-    - [TODO cop_camera2D_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_camera2D_var)
+    - [cop_camera2D_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_camera2D_var)
     - [TODO cop_camera3D_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_camera3D_var)
     - [TODO cop_float_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_float_var)
     - [TODO cop_int_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_int_var)
