@@ -11,21 +11,25 @@
 # Properties
 | Type | Name | Default Value |
 |:---|:---|:---|
-|  | []() |  |
+| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [_value](#bool-_value) |  |
 
 # Methods
 | Return Type | Name |
 |:---|:---|
-|  | []()() |
+| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [get_value](#bool-get_value-)() |
+| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [get_value_emit](#bool-get_value_emit-)() |
+| void | [set_value](#void-set_value--bool-value-)( [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) value ) |
+| void | [set_value_emit](#void-set_value_emit--bool-value-)( [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) value ) |
+| void | [disconnect_all](#void-disconnect_all-)() |
 
 # Signals
-### value_changed ( [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) value)
+### value_changed ( [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) value )
 Emitted when the [_value]() has been changed through the method [set_value_emit()]().
 ***
 
 # Property Descriptions
 ### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) _value
-The stored value that will be sent to obeservers when ever this value changes through the method [TODO set_value_emit()](). This value is also emitted to observers when the method [TODO get_value_emit()]() is called. You can also get/set the value without the need for emitting by calling the methods [TODO get_value()]() or [TODO set_value]()
+The stored value that will be sent to obeservers when ever this value changes through the method [set_value_emit()](#void-set_value_emit--bool-value-). This value is also emitted to observers when the method [get_value_emit()](#bool-get_value_emit-) is called. You can also get/set the value without the need for emitting by calling the methods [get_value()](#bool-get_value-) or [set_value()](#void-set_value--bool-value-)
 ***
 
 # Method Descriptions
@@ -38,7 +42,7 @@ This method returns the [_value](#bool-_value) and emits it to the observers.
 ### void set_value ( [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) value )
 This method sets the [_value](#bool-_value) without emitting to the obserers.
 ***
-### void set_value_emit ( [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) value)
+### void set_value_emit ( [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) value )
 This method sets the [_value](#bool-_value) and emits it to the observers.
 ***
 ### void disconnect_all ()
