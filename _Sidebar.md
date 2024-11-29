@@ -31,7 +31,7 @@
     - [cop_pool_manager_helper](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_pool_manager_helper)
     - [cop_update_manager_global_helper](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_update_manager_global_helper)
   - Observers
-    - [TODO cop_observer_action](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_observer_action)
+    - [cop_observer_action](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_observer_action)
     - [TODO cop_observer_bool](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_observer_bool)
     - [TODO cop_observer_float](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_observer_float)
     - [TODO cop_observer_int](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_observer_int)
