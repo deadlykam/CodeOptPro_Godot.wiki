@@ -1,1 +1,46 @@
-TODO
+**Class Name:** COP_ObserverBool
+
+**Inherits:** [Resource](https://docs.godotengine.org/en/stable/classes/class_resource.html)
+
+# Description
+[cop_observer_bool](https://github.com/deadlykam/CodeOptPro_Godot/blob/2b9efd75b1852d9acf2db82800a48144c66d3092/addons/kamran_wali/code_opt_pro/scripts/resources/observers/cop_observer_bool.gd) class stores and shares the reference to a [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) type. When the value has been changed then the changed value will also be emitted to its observers through the callables in the [Singal](https://docs.godotengine.org/en/stable/classes/class_signal.html). This class works as the [Observer Pattern](https://en.wikipedia.org/wiki/Observer_pattern). The value can NOT be set during editor mode but it can ONLY be set during run time.
+
+# Tutorial
+- [Tutorial Variable Creator](https://github.com/deadlykam/CodeOptPro_Godot/wiki/Tutorial-Variable-Creator)
+
+# Properties
+| Type | Name | Default Value |
+|:---|:---|:---|
+|  | []() |  |
+
+# Methods
+| Return Type | Name |
+|:---|:---|
+|  | []()() |
+
+# Signals
+### value_changed ( [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) value)
+Emitted when the [_value]() has been changed through the method [set_value_emit()]().
+***
+
+# Property Descriptions
+### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) _value
+The stored value that will be sent to obeservers when ever this value changes through the method [TODO set_value_emit()](). This value is also emitted to observers when the method [TODO get_value_emit()]() is called. You can also get/set the value without the need for emitting by calling the methods [TODO get_value()]() or [TODO set_value]()
+***
+
+# Method Descriptions
+### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) get_value ()
+This method returns the [_value](#bool-_value) without emitting to the observers.
+***
+### [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) get_value_emit ()
+This method returns the [_value](#bool-_value) and emits it to the observers.
+***
+### void set_value ( [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) value )
+This method sets the [_value](#bool-_value) without emitting to the obserers.
+***
+### void set_value_emit ( [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) value)
+This method sets the [_value](#bool-_value) and emits it to the observers.
+***
+### void disconnect_all ()
+This method removes/disconnects all the connected callable objects from the [Signal](https://docs.godotengine.org/en/stable/classes/class_signal.html) [value_changed](#value_changed--bool-value).
+***
