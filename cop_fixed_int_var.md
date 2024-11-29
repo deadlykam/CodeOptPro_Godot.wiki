@@ -13,7 +13,7 @@ The purpose of *_Fixed* post-fix scripts are that they will only share values an
 # Properties
 | Type | Name | Default Value |
 |:---|:---|:---|
-| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [_value](#int-get_value-) |  |
+| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [_value](#int-_value) |  |
 
 # Methods
 | Return Type | Name |
@@ -29,7 +29,7 @@ The stored value that will be shared through the method [get_value()](#int-get_v
 
 # Method Descriptions
 ### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) get_value ()
-This method returns the stored [_value](#int-get_value-).
+This method returns the stored [_value](#int-_value).
 
-**Note:** To get the stored value you MUST call this method. Do NOT call the [_value](#int-get_value-) directly as that may give unwanted results.
+**Note:** To get the stored value you MUST call this method. Do NOT call the [_value](#int-_value) directly as that may give unwanted results.
 ***
