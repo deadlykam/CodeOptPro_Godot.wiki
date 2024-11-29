@@ -36,7 +36,7 @@
     - [cop_observer_float](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_observer_float)
     - [cop_observer_int](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_observer_int)
     - [cop_observer_string](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_observer_string)
-    - [TODO cop_observer_vector2](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_observer_vector2)
+    - [cop_observer_vector2](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_observer_vector2)
     - [TODO cop_observer_vector3](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_observer_vector3)
   - Vars
     - [cop_bool_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_bool_var)
