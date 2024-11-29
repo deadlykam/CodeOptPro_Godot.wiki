@@ -24,7 +24,7 @@
 
 # Signals
 ### value_changed ( [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) value )
-Emitted when the [_value]() has been changed through the method [set_value_emit()]().
+Emitted when the [_value](#bool-_value) has been changed through the method [set_value_emit()](#void-set_value_emit--bool-value-).
 ***
 
 # Property Descriptions
