@@ -40,7 +40,7 @@
     - [cop_node3D_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_node3D_var)
     - [cop_node_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_node_var)
     - [cop_string_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_string_var)
-    - [TODO cop_vector2_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_vector2_var)
+    - [cop_vector2_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_vector2_var)
     - [TODO cop_vector3_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_vector3_var)
 - Script Templates
   - Node
