@@ -3,7 +3,7 @@
 **Inherits:** [Resource](https://docs.godotengine.org/en/stable/classes/class_resource.html)
 
 # Description
-This class stores and shares the reference to a [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float). The stored value can NOT and should NOT be changed during run time. It can ONLY be changed during editor mode.
+[cop_fixed_float_var](https://github.com/deadlykam/CodeOptPro_Godot/blob/da4d25dd14220cd0122b97186e3f492fc41c8253/addons/kamran_wali/code_opt_pro/scripts/resources/fixed_vars/cop_fixed_float_var.gd) class stores and shares the reference to a [float](https://docs.godotengine.org/en/stable/classes/class_float.html#class-float). The stored value can NOT and should NOT be changed during run time. It can ONLY be changed during editor mode.
 
 The purpose of *_Fixed* post-fix scripts are that they will only share values and NOT update them during run time.
 
