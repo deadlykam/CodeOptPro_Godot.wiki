@@ -23,7 +23,7 @@
   - Fixed Vars
     - [cop_fixed_bool_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_fixed_bool_var)
     - [cop_fixed_float_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_fixed_float_var)
-    - [TODO cop_fixed_int_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_fixed_int_var)
+    - [cop_fixed_int_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_fixed_int_var)
     - [TODO cop_fixed_string_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_fixed_string_var)
     - [TODO cop_fixed_vector2_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_fixed_vector2_var)
     - [TODO cop_fixed_vector3_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_fixed_vector3_var)
