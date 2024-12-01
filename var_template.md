@@ -13,17 +13,17 @@
 # Properties
 | Type | Name | Default Value |
 |:---|:---|:---|
-|  | []()() |  |
+| untype | [value](#untype-value) |  |
 
 # Methods
 | Return Type | Name |
 |:---|:---|
-|  | []()() |
-|  | []()() |
+| untype | [get_value](#untype-get_value-)() |
+| void | [set_value](#void-set_value--untype-value-)( untype value ) |
 
 # Property Descriptions
 ### untype value
-The stored value that will be shared through the method [TODO get_value()](). This value can also be changed during runtime through the method [TODO set_value()](). Tye property MUST be given a type. If NOT then this script will throw errors.
+The stored value that will be shared through the method [get_value()](#untype-get_value-). This value can also be changed during runtime through the method [set_value()](#void-set_value--untype-value-). The property MUST be given a type. If NOT then this script will throw errors.
 
 **Note:** This value can NOT have a pre-defined value when the application starts. It can only be set through script.
 ***
