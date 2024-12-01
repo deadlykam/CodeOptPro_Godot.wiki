@@ -27,4 +27,13 @@ The stored value that will be shared through the method [TODO get_value()](). Th
 
 **Note:** This value can NOT have a pre-defined value when the application starts. It can only be set through script.
 ***
-TODO: Continue
+
+# Method Descriptions
+### untype get_value ()
+This method returns the stored [_value](#untype-value). Do NOT call the [_value](#untype-value) directly as that may give unwanted results. The return type is untype. So make sure to give the return type same as the [_value's](#untype-value) type. If NOT done so then this script will give an error whenever this method is called.
+
+**Note:** To get the stored value you MUST call this method. Do NOT call the [_value](#untype-value) directly as that may give unwanted results.
+***
+### void set_value ( untype value )
+This method sets the [_value](#untype-value). Do NOT call the [_value](#untype-value) directly as that may give unwanted results. The parameter _value_ is untype. So make sure the type of this parameter is same as the [_value's](#untype-value) type. If NOT then this method will throw errors whenever it is called.
+***
