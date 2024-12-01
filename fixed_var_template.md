@@ -24,7 +24,7 @@
 ### [int](https://docs.godotengine.org/en/stable/classes/class_int.html) _value
 This is the property that will store a value. You can change type of the value to any type you want.
 
-**Note:** The reason for making the default type to [int](https://docs.godotengine.org/en/stable/classes/class_int.html) is because during writing this script [script templates](https://docs.godotengine.org/en/stable/tutorials/scripting/creating_script_templates.html) requires the property to have a type otherwise the property will NOT be added when creating a [script template](https://docs.godotengine.org/en/stable/tutorials/scripting/creating_script_templates.html).
+**Note:** The reason for making the default type to [int](https://docs.godotengine.org/en/stable/classes/class_int.html) is because during writing this script [script templates](https://docs.godotengine.org/en/stable/tutorials/scripting/creating_script_templates.html) requires that @export property to have a type otherwise the property will NOT be added when creating a [script template](https://docs.godotengine.org/en/stable/tutorials/scripting/creating_script_templates.html).
 ***
 
 # Method Descriptions
