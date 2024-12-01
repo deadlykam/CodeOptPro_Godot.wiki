@@ -13,24 +13,25 @@
 # Properties
 | Type | Name | Default Value |
 |:---|:---|:---|
-|  | []() |  |
+| untype | [_value](#untype-_value) |  |
 
 # Methods
 | Return Type | Name |
 |:---|:---|
-|  | []()() |
-|  | []()() |
-|  | []()() |
-|  | []()() |
+| untype | [get_value](#untype-get_value-)() |
+| untype | [get_value_emit](#untype-get_value_emit-)() |
+| void | [set_value](#void-set_value--untype-value-)( untype value ) |
+| void | [set_value_emit](#void-set_value_emit--untype-value-)( untype value ) |
+| void | [disconnect_all](#void-disconnect_all-)() |
 
 # Signals
 ### value_changed ( untype value )
-Emitted when the [TODO _value]() has been changed through the method [TODO set_value_emit()](). The parameter for the signal is untype. So make sure to give the type of the _value_ parameter same as the property [TODO _value's]() type. If NOT then every time this signal is emitted it will then throw an error.
+Emitted when the [_value](#untype-_value) has been changed through the method [set_value_emit()](#void-set_value_emit--untype-value-). The parameter for the signal is untype. So make sure to give the type of the _value_ parameter same as the property [_value](#untype-_value) type. If NOT then every time this signal is emitted it will then throw an error.
 ***
 
 # Property Descriptions
 ### untype _value
-The stored value that will be sent to observers when ever this value changes through the method [TODO set_value_emit()](). This value is also emitted to observers when the method [TODO get_value_emit()]() is called. You can also get/set the value without the need for emitting by calling the methods [TODO get_value()]() or [TODO set_value()]() respectively.
+The stored value that will be sent to observers when ever this value changes through the method [set_value_emit()](#void-set_value_emit--untype-value-). This value is also emitted to observers when the method [get_value_emit()](#untype-get_value_emit-) is called. You can also get/set the value without the need for emitting by calling the methods [get_value()](#untype-get_value-) or [set_value()](#void-set_value--untype-value-) respectively.
 **Note:** This property is untype so make sure to set the type for the property.
 ***
 
