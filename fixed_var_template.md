@@ -1,0 +1,31 @@
+**Inherits:** [Resource](https://docs.godotengine.org/en/stable/classes/class_resource.html)
+
+[Resource](https://docs.godotengine.org/en/stable/classes/class_resource.html) template script for creating new _fixed var_ type variables.
+
+# Description
+*fixed_var_template* is [Resource](https://docs.godotengine.org/en/stable/classes/class_resource.html) template script. You can use this template script to create new scripts/objects that will act as a _fixed var_. These scripts basically stores values and will share the stored value through reference.
+
+# Tutorial
+- [Tutorial Variable Creator - Fixed Vars](https://github.com/deadlykam/CodeOptPro_Godot/wiki/Tutorial-Variable-Creator#fixed-vars)
+
+# Properties
+| Type | Name | Default Value |
+|:---|:---|:---|
+|  | []() |  |
+
+# Methods
+| Return Type | Name |
+|:---|:---|
+|  | []() |
+
+# Property Descriptions
+### [int](https://docs.godotengine.org/en/stable/classes/class_int.html) _value
+This is the property that will store a value. You can change type of the value to any type you want.
+
+**Note:** The reason for making the default type to [int](https://docs.godotengine.org/en/stable/classes/class_int.html) is because during writing this script [script templates](https://docs.godotengine.org/en/stable/tutorials/scripting/creating_script_templates.html) requires the property to have a type otherwise the property will NOT be added when creating a [script template](https://docs.godotengine.org/en/stable/tutorials/scripting/creating_script_templates.html).
+***
+
+# Method Descriptions
+### untype get_value()
+This method returns the stored [_value](https://github.com/deadlykam/CodeOptPro_Godot/wiki/_new#int-_value). The return type is untype. So make sure to give the return type same as the [_value's](https://github.com/deadlykam/CodeOptPro_Godot/wiki/_new#int-_value) type. If NOT done so then this script will give an error whenever this method is called.
+***
