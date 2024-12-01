@@ -13,23 +13,24 @@
 # Properties
 | Type | Name | Default Value |
 |:---|:---|:---|
-|  | []() |  |
+| untype | [_manager](#untype-_manager) |  |
 
 # Methods
 | Return Type | Name |
 |:---|:---|
-|  | []()() |
-|  | []()() |
+| void | [set_manager](#void-set_manager--untype-manager-)( untype manager ) |
+| untype | [get_manager](#untype-get_manager-)() |
+| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) | [has_manager](#bool-has_manager-)() |
 
 # Properties
 ### untype _manager
 This property stores the reference to the script that will can be shared. The property is untype and MUST be a script type. If NOT a type is given then this script will give error.
 
-**Note:** Do NOT set/get this property directly. Use the [TODO set_manager()]() method to set the property and use the [TODO get_manager()]() method to get the stored value.
+**Note:** Do NOT set/get this property directly. Use the [set_manager()](#void-set_manager--untype-manager-) method to set the property and use the [get_manager()](#untype-get_manager-) method to get the stored value.
 ***
 
 # Methods
-### void set_manager (untype manager)
+### void set_manager ( untype manager )
 This method sets the [_manager](#untype-_manager) property. Basically this means that this method stores the reference to a script. The parameter *manager* is untype. So make sure the type of this parameter is same as the [_manager's](#untype-_manager) type. If NOT then this method will throw errors whenever it is called.
 ***
 ### untype get_manager ()
