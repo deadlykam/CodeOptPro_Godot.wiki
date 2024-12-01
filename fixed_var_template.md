@@ -3,7 +3,7 @@
 [Resource](https://docs.godotengine.org/en/stable/classes/class_resource.html) template script for creating new _fixed var_ type variables.
 
 # Description
-[fixed_var_template](https://github.com/deadlykam/CodeOptPro_Godot/blob/2b9efd75b1852d9acf2db82800a48144c66d3092/addons/kamran_wali/code_opt_pro/script_templates/Resource/fixed_var_template.gd) is a [Resource](https://docs.godotengine.org/en/stable/classes/class_resource.html) template script. You can use this template script to create new scripts/objects that will act as a _fixed var_. These scripts basically stores values and will share the stored value through reference.
+[fixed_var_template](https://github.com/deadlykam/CodeOptPro_Godot/blob/2b9efd75b1852d9acf2db82800a48144c66d3092/addons/kamran_wali/code_opt_pro/script_templates/Resource/fixed_var_template.gd) is a [Resource](https://docs.godotengine.org/en/stable/classes/class_resource.html) template script. You can use this template script to create new scripts/objects that will act as a _fixed var_. These scripts basically stores values and will share the stored value through reference. Example of _fixed var_ scripts are [cop_fixed_bool_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_fixed_bool_var), [cop_fixed_float_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_fixed_float_var) and [cop_fixed_int_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_fixed_int_var).
 
 **Note:** Make sure to give a unique class name for the new script so that you can create it in the editor.
 
