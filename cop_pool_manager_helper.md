@@ -24,7 +24,7 @@ This class stores and shares the reference to a [base_pool](https://github.com/d
 ### [COP_Pool](https://github.com/deadlykam/CodeOptPro_Godot/wiki/base_pool) _manager
 This property stores the reference to the [base_pool](https://github.com/deadlykam/CodeOptPro_Godot/wiki/base_pool).
 
-**Note:** Do NOT set/get this property directly. Use the [set_manager() TODO]() method to set the reference of the pool object manager and use the [get_manager() TODO]() method for getting the reference of the pool object manager.
+**Note:** Do NOT set/get this property directly. Use the [set_manager()](#void-set_manager--cop_pool-manager-) method to set the reference of the pool object manager and use the [get_manager()](#cop_pool-get_manager-) method for getting the reference of the pool object manager.
 ***
 
 # Method Descriptions
