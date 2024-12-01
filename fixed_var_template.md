@@ -11,12 +11,12 @@
 # Properties
 | Type | Name | Default Value |
 |:---|:---|:---|
-|  | []() |  |
+| [int](https://docs.godotengine.org/en/stable/classes/class_int.html) | [_value](#int-_value) |  |
 
 # Methods
 | Return Type | Name |
 |:---|:---|
-|  | []() |
+| untype | [get_value](#untype-get_value-)() |
 
 # Property Descriptions
 ### [int](https://docs.godotengine.org/en/stable/classes/class_int.html) _value
@@ -26,6 +26,6 @@ This is the property that will store a value. You can change type of the value t
 ***
 
 # Method Descriptions
-### untype get_value()
+### untype get_value ()
 This method returns the stored [_value](https://github.com/deadlykam/CodeOptPro_Godot/wiki/_new#int-_value). The return type is untype. So make sure to give the return type same as the [_value's](https://github.com/deadlykam/CodeOptPro_Godot/wiki/_new#int-_value) type. If NOT done so then this script will give an error whenever this method is called.
 ***
