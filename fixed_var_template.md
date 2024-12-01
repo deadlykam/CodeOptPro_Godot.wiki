@@ -5,6 +5,8 @@
 # Description
 *fixed_var_template* is [Resource](https://docs.godotengine.org/en/stable/classes/class_resource.html) template script. You can use this template script to create new scripts/objects that will act as a _fixed var_. These scripts basically stores values and will share the stored value through reference.
 
+**Note:** Make sure to give a unique class name for the new script so that you can create it in the editor.
+
 # Tutorial
 - [Tutorial Variable Creator - Fixed Vars](https://github.com/deadlykam/CodeOptPro_Godot/wiki/Tutorial-Variable-Creator#fixed-vars)
 
