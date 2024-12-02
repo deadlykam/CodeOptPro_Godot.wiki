@@ -23,7 +23,7 @@ The script is designed in a way that every new pooling object manager type will 
 | [COP_FixedBoolVar](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_fixed_bool_var) | [_is_enable_at_start](#cop_fixedboolvar-_is_enable_at_start) |  |
 | [Array](https://docs.godotengine.org/en/stable/classes/class_array.html)[[Node](https://docs.godotengine.org/en/stable/classes/class_node.html)] | [_p_objects](#arraynode-_p_objects) |  |
 | [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) | [_pool_object_holder](#node-_pool_object_holder) |  |
-| Untype | [_p_index_object](#untype-_p_index_object) |  |
+| [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [_p_index_object](#int-_p_index_object--0) |  |
 | [Array](https://docs.godotengine.org/en/stable/classes/class_array.html)[[Node](https://docs.godotengine.org/en/stable/classes/class_node.html)] | [_requests](#arraynode-_requests) |  |
 | [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) | [_object_cur](#node-_object_cur) |  |
 | [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [_pointer_pool_object](#int-_pointer_pool_object---1) | -1 |
@@ -60,12 +60,12 @@ This flag enables/disables the pool object manager when the scene starts. If tru
 **Note:** You can also enable/disable the pool object manager during run time by calling the method [set_active()](#void-set_active--bool-is_enable-).
 ***
 ### [Array](https://docs.godotengine.org/en/stable/classes/class_array.html)[[Node](https://docs.godotengine.org/en/stable/classes/class_node.html)] _p_objects
-These are the pool objects that will be shared and with other scripts. For an object to be considered as a pool object it MUST be child of [Node](https://docs.godotengine.org/en/stable/classes/class_node.html). This means [Node2D](https://docs.godotengine.org/en/stable/classes/class_node2d.html), [Node3D](https://docs.godotengine.org/en/stable/classes/class_node3d.html#class-node3d), Area3D(https://docs.godotengine.org/en/stable/classes/class_area3d.html) etc. can all be considered as pool object because they all are children of [Node](https://docs.godotengine.org/en/stable/classes/class_node.html).
+These are the pool objects that will be shared and with other scripts. For an object to be considered as a pool object it MUST be child of [Node](https://docs.godotengine.org/en/stable/classes/class_node.html). This means [Node2D](https://docs.godotengine.org/en/stable/classes/class_node2d.html), [Node3D](https://docs.godotengine.org/en/stable/classes/class_node3d.html#class-node3d), [Area3D](https://docs.godotengine.org/en/stable/classes/class_area3d.html) etc. can all be considered as pool object because they all are children of [Node](https://docs.godotengine.org/en/stable/classes/class_node.html).
 ***
 ### [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) _pool_object_holder
 This is the [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) from which all the pool objects will be loaded into the [_p_objects](https://github.com/deadlykam/CodeOptPro_Godot/wiki/base_pool/_edit#arraynode-_p_objects) array. Basically this means that this [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) contains all the pool objects for this pool object manager.
 ***
-### Untype _p_index_object
+### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) _p_index_object = 0
 This index is used for populating the [_p_objects](https://github.com/deadlykam/CodeOptPro_Godot/wiki/base_pool/_edit#arraynode-_p_objects) array with pool objects.
 
 **Note:** The type for this property is NOT given. This is a mistake and will be fixed in future updates.
