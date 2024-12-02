@@ -8,7 +8,7 @@ Base class for all the bar objects.
 
 # Description
 
-_base_bar_ is the parent/base class for all the bar objects in the tool/plugin [CodeOptPro](https://github.com/deadlykam/CodeOptPro_Godot). The script is designed in a way that every new bar type will need to extend from _base_bar_. That way it will be easier to keep the bars organized and having common parent. This will also help in making sure that new/current bars can be just dragged and dropped into other scripts and it will work no matter what type of a bar is used, [SOLID principles](https://en.wikipedia.org/wiki/SOLID). The bar for example can be used as player health.
+[base_bar](https://github.com/deadlykam/CodeOptPro_Godot/blob/2b9efd75b1852d9acf2db82800a48144c66d3092/addons/kamran_wali/code_opt_pro/scripts/bars/base_bar.gd) is the parent/base class for all the bar objects in the tool/plugin [CodeOptPro](https://github.com/deadlykam/CodeOptPro_Godot). The script is designed in a way that every new bar type will need to extend from _base_bar_. That way it will be easier to keep the bars organized and having common parent. This will also help in making sure that new/current bars can be just dragged and dropped into other scripts and it will work no matter what type of a bar is used, [SOLID principles](https://en.wikipedia.org/wiki/SOLID). The bar for example can be used as player health.
 
 # Properties
 | Type | Name | Default Value |
