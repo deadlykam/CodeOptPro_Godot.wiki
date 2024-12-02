@@ -7,7 +7,7 @@
 Base class for all the pool object manager.
 
 # Description
-*base_pool* is the parent/base class for all the pool object manager. This script uses the [pool](https://en.wikipedia.org/wiki/Pool_(computer_science)) system to pre-load objects in the memory and later share those pool objects. This saves performance by sharing the same object over and over rather than creating new objects during run time.
+[base_pool](https://github.com/deadlykam/CodeOptPro_Godot/blob/2b9efd75b1852d9acf2db82800a48144c66d3092/addons/kamran_wali/code_opt_pro/scripts/pools/base_pool.gd) is the parent/base class for all the pool object manager. This script uses the [pool](https://en.wikipedia.org/wiki/Pool_(computer_science)) system to pre-load objects in the memory and later share those pool objects. This saves performance by sharing the same object over and over rather than creating new objects during run time.
 
 The pool object manager is also an [update object](https://github.com/deadlykam/CodeOptPro_Godot/wiki/Tutorial-Update-Manager#creating-and-adding-update-object). This means the pool object manager is updated by the [base_update_manager](https://github.com/deadlykam/CodeOptPro_Godot/wiki/base_update_manager). It is also an [auto setup object](https://github.com/deadlykam/CodeOptPro_Godot/wiki/Tutorial-Update-Manager#auto-setup-objects) as well which means certain setup will be done in the editor mode.
 
