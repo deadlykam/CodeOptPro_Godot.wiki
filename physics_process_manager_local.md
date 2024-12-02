@@ -4,7 +4,7 @@
 
 # Description
 
-*physics_process_manager_local* is the update manager that uses the *_physics_process(delta)* method to update the update manager and all of the update objects. The prefix *local* means that this update manager can only be shared locally which is by dragging and droping the object containing the script *physics_process_manager_local* to other object's [base_update_manager](https://github.com/deadlykam/CodeOptPro_Godot/wiki/base_update_manager) properties.
+[physics_process_manager_local](https://github.com/deadlykam/CodeOptPro_Godot/blob/2b9efd75b1852d9acf2db82800a48144c66d3092/addons/kamran_wali/code_opt_pro/scripts/managers/updates/physics_process_manager_local.gd) is the update manager that uses the *_physics_process(delta)* method to update the update manager and all of the update objects. The prefix *local* means that this update manager can only be shared locally which is by dragging and droping the object containing the script *physics_process_manager_local* to other object's [base_update_manager](https://github.com/deadlykam/CodeOptPro_Godot/wiki/base_update_manager) properties.
 
 # Tutorials
 - [Tutorial Update Manager](https://github.com/deadlykam/CodeOptPro_Godot/wiki/Tutorial-Update-Manager)
