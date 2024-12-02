@@ -1,5 +1,5 @@
 # Tutorial Variable Creator
-I have also added a feature that allows to share/use data in a performant way by extending the [Resource](https://docs.godotengine.org/en/stable/classes/class_resource.html) script. For now there are 3 categories of data share and each have their own different data types.
+I have also added a feature that allows to share/use data in a performant way by extending the [Resource](https://docs.godotengine.org/en/stable/classes/class_resource.html) script. For now there are 4 categories of data share and each have their own different data types.
 
 # Fixed Vars
 In this category different type of data types are shared, example bool, float, int, string etc. You only need to create one fixed var and share it with multiple objects, example - If five objects needs an int value of 1 then create a [fixed var of type int](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_fixed_int_var) that has the value 1 and share that. In that way only one int value of 1 is created instead of five which saves some memory. Like the name suggests the values are fixed and can/should **NOT** be updated. Otherwise it defeats the purpose of its function. Only call the _get_value()_ function to get the value and do **NOT** change the property *_value* through script.
