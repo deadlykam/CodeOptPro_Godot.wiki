@@ -67,8 +67,6 @@ This is the [Node](https://docs.godotengine.org/en/stable/classes/class_node.htm
 ***
 ### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) _p_index_object = 0
 This index is used for populating the [_p_objects](https://github.com/deadlykam/CodeOptPro_Godot/wiki/base_pool/_edit#arraynode-_p_objects) array with pool objects.
-
-**Note:** The type for this property is NOT given. This is a mistake and will be fixed in future updates.
 ***
 ### [Array](https://docs.godotengine.org/en/stable/classes/class_array.html)[[Node](https://docs.godotengine.org/en/stable/classes/class_node.html)] _requests
 This property stores all the pooling requests from other scripts. The request is for sending other scripts a pool object. The pool object manager goes through all the requests till this array is empty. See the method [add_request()](#void-add_requests--node-object-) for more details.
