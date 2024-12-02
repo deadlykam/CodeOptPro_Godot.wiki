@@ -7,7 +7,7 @@
 Base class for all the timer objects.
 
 # Description
-*base_timer* is the parent/base class for all the timer objects. This script handles featured related to time that is counting down or up.
+[base_timer](https://github.com/deadlykam/CodeOptPro_Godot/blob/2b9efd75b1852d9acf2db82800a48144c66d3092/addons/kamran_wali/code_opt_pro/scripts/timers/base_timer.gd) is the parent/base class for all the timer objects. This script handles featured related to time that is counting down or up.
 
 The script is designed in a way that every new timer object type will need to extend from *base_timer*. That way it will be easier to keep the timer objects organized and having common parent. This will also help in making sure that new/current timer objects can be just dragged and dropped into other scripts and it will work no matter what type of a timer objct is used, [SOLID principles](https://en.wikipedia.org/wiki/SOLID).
 
