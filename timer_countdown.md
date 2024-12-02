@@ -3,7 +3,7 @@
 **Inherited By:** [timer_countdown_time](https://github.com/deadlykam/CodeOptPro_Godot/wiki/timer_countdown_time)
 
 # Description
-*timer_countdown* is the script that counts down from a given second to 0.
+[timer_countdown](https://github.com/deadlykam/CodeOptPro_Godot/blob/2b9efd75b1852d9acf2db82800a48144c66d3092/addons/kamran_wali/code_opt_pro/scripts/timers/timer_countdown.gd) is the script that counts down from a given second to 0.
 
 # Tutorial
 - [Tutorial Timer](https://github.com/deadlykam/CodeOptPro_Godot/wiki/Tutorial-Timer)
