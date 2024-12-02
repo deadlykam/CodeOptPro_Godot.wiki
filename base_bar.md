@@ -61,7 +61,7 @@ This method gets the normal value of the bar which is in the range of 0.0 to 1.0
 ### void add ([int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) value)
 This method adds to the [_value_cur](#int-_value_cur--0) or the current value of the bar. The added amount will NOT go over [_value_max](#int-_value_max--1) or the max value. If _value_ given makes the current value greater than max value then the current value will be set to max value.
 
-**Note:** It is recommended to NOT give negative values as that will potentially make the current value go below 0. This is a bug that will be fixed in future updates and most likely negative values will be ignored by this method. Again it is recommended to NOT use subtraction in this method.
+**Note:** If the parameter *value* given is less than and equal to 0 then the calculation will be ignored and nothing will happen. Only positive values greater than 0 will be allowed for calculation.
 ***
 ### [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) get_value_max ()
 This method returns the [_value_max](#int-_value_max--1) value which is the maximum value.
