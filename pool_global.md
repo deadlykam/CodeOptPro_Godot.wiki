@@ -3,7 +3,7 @@
 **Inherited By:** [COP_pool_manager_global_template](https://github.com/deadlykam/CodeOptPro_Godot/wiki/COP_pool_manager_global_template)
 
 # Description
-This pool object manager uses [physics_process_manager_global](https://github.com/deadlykam/CodeOptPro_Godot/wiki/physics_process_manager_global) or [process_manager_global](https://github.com/deadlykam/CodeOptPro_Godot/wiki/process_manager_global) update manager for updating per frame.
+[pool_global](https://github.com/deadlykam/CodeOptPro_Godot/blob/2b9efd75b1852d9acf2db82800a48144c66d3092/addons/kamran_wali/code_opt_pro/scripts/pools/pool_global.gd) uses [physics_process_manager_global](https://github.com/deadlykam/CodeOptPro_Godot/wiki/physics_process_manager_global) or [process_manager_global](https://github.com/deadlykam/CodeOptPro_Godot/wiki/process_manager_global) update manager for updating per frame.
 
 # Tutorial
 - [Tutorial Pool](https://github.com/deadlykam/CodeOptPro_Godot/wiki/Tutorial-Pool)
