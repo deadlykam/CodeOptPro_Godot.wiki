@@ -1,7 +1,7 @@
 **Inherits:** [timer_countdown](https://github.com/deadlykam/CodeOptPro_Godot/wiki/timer_countdown)
 
 # Description
-*timer_countdown_time* is the script that counts down from a given second to 0. The time second can be pre-defined before the scene/application starts.
+[timer_countdown_time](https://github.com/deadlykam/CodeOptPro_Godot/blob/2b9efd75b1852d9acf2db82800a48144c66d3092/addons/kamran_wali/code_opt_pro/scripts/timers/timer_countdown_time.gd) is the script that counts down from a given second to 0. The time second can be pre-defined before the scene/application starts.
 
 # Tutorial
 - [Tutorial Timer](https://github.com/deadlykam/CodeOptPro_Godot/wiki/Tutorial-Timer)
