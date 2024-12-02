@@ -3,6 +3,9 @@
 # Description
 [normal_bar_values](https://github.com/deadlykam/CodeOptPro_Godot/blob/2b9efd75b1852d9acf2db82800a48144c66d3092/addons/kamran_wali/code_opt_pro/scripts/bars/normal_bar_values.gd) is similar to [normal_bar](https://github.com/deadlykam/CodeOptPro_Godot/wiki/normal_bar) in functionalities. The only difference is that you must provide the max and current value in the script itself. It will set the max and current values in the _ready() method.
 
+# Tutorials
+- [Tutorial Bar](https://github.com/deadlykam/CodeOptPro_Godot/wiki/Tutorial-Bar)
+
 # Properties
 | Type | Name | Default Value |
 |:---|:---|:---|
