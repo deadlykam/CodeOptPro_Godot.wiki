@@ -3,7 +3,7 @@
 **Inherits:** [Resource](https://docs.godotengine.org/en/stable/classes/class_resource.html)
 
 # Description
-This class stores and shares the reference to a [base_update_manager](https://github.com/deadlykam/CodeOptPro_Godot/wiki/base_update_manager).
+[cop_update_manager_global_helper](https://github.com/deadlykam/CodeOptPro_Godot/blob/2b9efd75b1852d9acf2db82800a48144c66d3092/addons/kamran_wali/code_opt_pro/scripts/resources/managers/cop_update_manager_global_helper.gd) class stores and shares the reference to a [base_update_manager](https://github.com/deadlykam/CodeOptPro_Godot/wiki/base_update_manager).
 
 # Tutorials
 - [Tutorial Variable Creator](https://github.com/deadlykam/CodeOptPro_Godot/wiki/Tutorial-Variable-Creator)
