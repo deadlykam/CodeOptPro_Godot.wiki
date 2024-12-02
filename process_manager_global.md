@@ -1,7 +1,7 @@
 **Inherits:** [process_manager_local](https://github.com/deadlykam/CodeOptPro_Godot/wiki/process_manager_local)
 
 # Description
-*process_manager_global* is the update manager that uses the *_process(delta)* method to update the update manager and all of the update objects. The prefix *global* means that this update manager can only be shared globally which is by creating a [cop_update_manager_global_helper](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_update_manager_global_helper) resource file and then dragging and dropping, or by selecting it from the drop down list, the resource reference into the other object's [cop_update_manager_global_helper](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_update_manager_global_helper) properties.
+[process_manager_global](https://github.com/deadlykam/CodeOptPro_Godot/blob/2b9efd75b1852d9acf2db82800a48144c66d3092/addons/kamran_wali/code_opt_pro/scripts/managers/updates/process_manager_global.gd) is the update manager that uses the *_process(delta)* method to update the update manager and all of the update objects. The prefix *global* means that this update manager can only be shared globally which is by creating a [cop_update_manager_global_helper](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_update_manager_global_helper) resource file and then dragging and dropping, or by selecting it from the drop down list, the resource reference into the other object's [cop_update_manager_global_helper](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_update_manager_global_helper) properties.
 
 # Tutorials
 - [Tutorial Update Manager](https://github.com/deadlykam/CodeOptPro_Godot/wiki/Tutorial-Update-Manager)
