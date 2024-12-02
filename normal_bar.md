@@ -16,6 +16,8 @@
 # Method Descriptions
 ### void subtract ( [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) value )
 This method subtracts the [_value_cur](https://github.com/deadlykam/CodeOptPro_Godot/wiki/base_bar#int-_value_cur--0) with the given _value_. While subtracting the [_value_cur](https://github.com/deadlykam/CodeOptPro_Godot/wiki/base_bar#int-_value_cur--0) property will never go below 0. It will stop at 0.
+
+**Note:** If the parameter *value* given is less than and equal to 0 then the calculation will be ignored and nothing will happen. Only positive values greater than 0 will be allowed for calculation.
 ***
 
 # Example
