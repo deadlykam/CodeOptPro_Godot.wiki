@@ -1,4 +1,5 @@
 ### **TUTORIALS**
+- [Tutorial Bar](https://github.com/deadlykam/CodeOptPro_Godot/wiki/Tutorial-Bar)
 - [Tutorial Debug](https://github.com/deadlykam/CodeOptPro_Godot/wiki/Tutorial-Debug)
 - [Tutorial Instantiate Object](https://github.com/deadlykam/CodeOptPro_Godot/wiki/Tutorial-Instantiate-Object)
 - [Tutorial Pool](https://github.com/deadlykam/CodeOptPro_Godot/wiki/Tutorial-Pool)
