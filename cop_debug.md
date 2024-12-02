@@ -3,7 +3,7 @@
 Debugger to help print debugs.
 
 # Description
-This is a static class that helps with printing different type of debugs. Since this is a static class you can call the methods directly.
+[cop_debug](https://github.com/deadlykam/CodeOptPro_Godot/blob/2b9efd75b1852d9acf2db82800a48144c66d3092/addons/kamran_wali/code_opt_pro/scripts/debugs/cop_debug.gd) is a static class that helps with printing different type of debugs. Since this is a static class you can call the methods directly.
 
 # Tutorials
 - [Tutorial Debug](https://github.com/deadlykam/CodeOptPro_Godot/wiki/Tutorial-Debug)
