@@ -22,6 +22,7 @@ This script calls the *_ready()* method. So if you extend this script and need t
 | [Array](https://docs.godotengine.org/en/stable/classes/class_array.html)[[Node](https://docs.godotengine.org/en/stable/classes/class_node.html)] | [_objects](#arraynode-_objects) |  |
 | [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [_num_update](#int-_num_update--1) | 1 |
 | [COP_FixedBoolVar](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_fixed_bool_var) | [_is_set_num_update](#cop_fixedboolvar-_is_set_num_update) |  |
+| [COP_FixedBoolVar](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_fixed_bool_var) | [_is_enabled_start](#cop_fixedboolvar-_is_enable_start) |  |
 | [Array](https://docs.godotengine.org/en/stable/classes/class_array.html)[[Node](https://docs.godotengine.org/en/stable/classes/class_node.html)] | [_remove_objects](#arraynode-_remove_objects) |  |
 | [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [_pointer](#int-_pointer--0) | 0 |
 | [int](https://docs.godotengine.org/en/stable/classes/class_int.html#class-int) | [_index_update](#int-_index_update--0) | 0 |
@@ -62,6 +63,9 @@ Example: If the value is set to 10 then 10 objects will be updated per frame.
 ***
 ### [COP_FixedBoolVar](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_fixed_bool_var) _is_set_num_update
 This flag enables/disables auto number of update setup. If true then number of update will be set automatically. If null or false then the user needs to give value to the [_num_update](#int-_num_update--1).
+***
+### [COP_FixedBoolVar](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_fixed_bool_var) _is_enable_start
+This flag enables/disables the Update Manager at start up which is when the application starts. If null or true then it means the Update Manager will be active at start up. If false then the Update Manager will be inactive at start up. If inactive then it can be activated manually by calling the [set_enabled(bool)](#void-set_enabled--bool-is_enable-) method.
 ***
 ### [Array](https://docs.godotengine.org/en/stable/classes/class_array.html)[[Node](https://docs.godotengine.org/en/stable/classes/class_node.html)] _remove_objects
 An array containing all the objects to remove from [_objects](#arraynode-_objects).
