@@ -23,6 +23,7 @@
 - Resources
   - Fixed Vars
     - [cop_fixed_bool_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_fixed_bool_var)
+    - [cop_fixed_color_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_fixed_color_var)
     - [cop_fixed_float_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_fixed_float_var)
     - [cop_fixed_int_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_fixed_int_var)
     - [cop_fixed_string_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_fixed_string_var)
@@ -34,6 +35,7 @@
   - Observers
     - [cop_observer_action](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_observer_action)
     - [cop_observer_bool](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_observer_bool)
+    - [cop_observer_color](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_observer_color)
     - [cop_observer_float](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_observer_float)
     - [cop_observer_int](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_observer_int)
     - [cop_observer_string](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_observer_string)
@@ -43,6 +45,7 @@
     - [cop_bool_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_bool_var)
     - [cop_camera2D_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_camera2D_var)
     - [cop_camera3D_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_camera3D_var)
+    - [cop_color_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_color_var)
     - [cop_float_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_float_var)
     - [cop_int_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_int_var)
     - [cop_node2D_var](https://github.com/deadlykam/CodeOptPro_Godot/wiki/cop_node2D_var)
